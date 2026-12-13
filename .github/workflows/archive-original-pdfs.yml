@@ -1,0 +1,107 @@
+name: Archive original paper PDFs
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/archive-original-pdfs.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and validate original PDFs
+        shell: bash
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y poppler-utils
+          fi
+          python3 - <<'PY'
+          import concurrent.futures, hashlib, json, re, subprocess, unicodedata, urllib.request, urllib.parse, pathlib
+          root = pathlib.Path(".")
+          records = [json.loads(s) for s in (root / "papers.jsonl").read_text(encoding="utf-8").splitlines() if s.strip()]
+          allowed = {"arxiv.org", "aclanthology.org", "proceedings.neurips.cc", "link.springer.com"}
+          limit = 50 * 1024 * 1024
+          def normalized(s):
+              s = unicodedata.normalize("NFKD", s).lower()
+              return "".join(c for c in s if c.isascii() and c.isalnum())
+          def words(s):
+              return set(re.findall(r"[a-z0-9]+", unicodedata.normalize("NFKD", s).lower()))
+          def fetch(r):
+              url = r.get("pdf_url")
+              row = {"id": r["id"], "title": r["title"], "source_url": url or r["url"]}
+              if not url:
+                  return dict(row, status="link_only", reason="No direct PDF URL in index")
+              parsed = urllib.parse.urlparse(url)
+              if parsed.scheme != "https" or parsed.hostname not in allowed:
+                  return dict(row, status="not_downloaded", reason="URL outside approved publication hosts")
+              slug = re.sub(r"[^A-Za-z0-9]+", "-", r["title"]).strip("-")[:100]
+              target = root / "pdfs" / r["category"] / (r["id"] + "-" + slug + ".pdf")
+              target.parent.mkdir(parents=True, exist_ok=True)
+              tmp = target.with_suffix(".pdf.part")
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent":"FreanPaperLibrary/1.0 (personal research archive)"}), timeout=35) as response:
+                      if urllib.parse.urlparse(response.geturl()).scheme != "https":
+                          raise ValueError("Non-HTTPS redirect")
+                      with tmp.open("wb") as out:
+                          size = 0
+                          while True:
+                              chunk = response.read(65536)
+                              if not chunk:
+                                  break
+                              size += len(chunk)
+                              if size > limit:
+                                  raise ValueError("File exceeds 50 MiB archive limit")
+                              out.write(chunk)
+                  with tmp.open("rb") as f:
+                      if f.read(5) != b"%PDF-":
+                          raise ValueError("Response is not a PDF")
+                  first = subprocess.run(["pdftotext", "-f", "1", "-l", "1", str(tmp), "-"], capture_output=True, text=True, timeout=20, check=True).stdout
+                  expected = normalized(r["title"])
+                  actual = normalized(first)
+                  terms = words(r["title"])
+                  coverage = len(terms & words(first)) / max(1, len(terms))
+                  if expected not in actual and coverage < 0.85:
+                      raise ValueError("Title could not be matched to first page; manual verification needed")
+                  digest = hashlib.sha256(tmp.read_bytes()).hexdigest()
+                  tmp.replace(target)
+                  return dict(row, status="saved", path=target.as_posix(), bytes=size, sha256=digest)
+              except Exception as exc:
+                  tmp.unlink(missing_ok=True)
+                  return dict(row, status="not_downloaded", reason=str(exc)[:300])
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+              results = list(pool.map(fetch, records))
+          saved = [r for r in results if r["status"] == "saved"]
+          manifest = {"total": len(results), "saved": len(saved), "not_downloaded": len(results)-len(saved), "records": results}
+          (root / "pdf-manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+          lines = ["# Original PDF archive", "", f"Saved: {len(saved)} / {len(results)}", "", "Downloads use public publisher/preprint URLs; inaccessible or mismatched files are not replaced with fabricated PDFs.", "", "| ID | Status | File / reason |", "| --- | --- | --- |"]
+          for r in results:
+              detail = ("[" + r["id"] + ".pdf](" + r["path"] + ")") if r["status"] == "saved" else r.get("reason", "").replace("|", "/").replace("\n", " ")
+              lines.append(f"| {r['id']} | {r['status']} | {detail} |")
+              print(r["id"], r["status"], r.get("reason", r.get("path", "")))
+          (root / "pdf-archive.md").write_text("\n".join(lines)+"\n", encoding="utf-8")
+          readme = root / "README.md"
+          old = readme.read_text(encoding="utf-8")
+          note = "\n\n## 原文 PDF\n\n[PDF 归档及下载状态](pdf-archive.md) · [机器可读清单](pdf-manifest.json)\n\n" + f"已保存原文 PDF {len(saved)} / {len(results)} 项。未成功的条目保留原始链接及原因。\n"
+          marker = "\n\n## 原文 PDF\n"
+          old = old.split(marker, 1)[0].replace("GitHub 版为本地上下文版的精简同步，保留47项核心记录，并未包含 PDF 全文。", "GitHub 版保留47项核心记录，原文 PDF 见独立归档。")
+          readme.write_text(old.rstrip()+note, encoding="utf-8")
+          ignore = root / ".gitignore"
+          if ignore.exists():
+              ignore.write_text("\n".join(s for s in ignore.read_text().splitlines() if s.strip() != "pdfs/")+"\n")
+          PY
+      - name: Commit downloaded originals and manifest
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md .gitignore pdf-manifest.json pdf-archive.md
+          if [ -d pdfs ]; then git add --force pdfs/; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive verified original paper PDFs"
+            git push origin main
+          fi
