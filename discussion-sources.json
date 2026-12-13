@@ -1,0 +1,86 @@
+{
+  "S01": {
+    "date": "2026-12-14",
+    "title": "本地化行业未来文章与润色讨论",
+    "type": "当前对话／用户提供的 AI 辅助文章草稿",
+    "link": null
+  },
+  "S02": {
+    "date": "2026-12-14",
+    "title": "个人语言语料、风格微调、关系记忆与聊天决策",
+    "type": "当前对话",
+    "link": null
+  },
+  "S03": {
+    "date": "2026-12-14",
+    "title": "AI 直出文章及独立审稿",
+    "type": "当前对话",
+    "link": null
+  },
+  "S04": {
+    "date": "2026-12-12至13",
+    "title": "游戏 Agent 与可解释性论文精读",
+    "type": "历史对话摘要／Codex 使用记录",
+    "link": "https://chatgpt.com/c/6b1d5c82-8d30-83e8-a075-2ae143289de7"
+  },
+  "S05": {
+    "date": "2026-12-04",
+    "title": "VLA、通用模型、TM/TB 与 context",
+    "type": "历史对话摘要／vla_general_models_localization_chat.md",
+    "link": null
+  },
+  "S06": {
+    "date": "2026-09-20",
+    "title": "翻译微调量化案例及项目成本",
+    "type": "历史对话摘要",
+    "link": null
+  },
+  "S07": {
+    "date": "2026-11-24至26",
+    "title": "盘点本地微调模型及对照实验",
+    "type": "历史对话摘要／盘点最佳本地微调模型_聊天记录_2026-11-24.md",
+    "link": null
+  },
+  "S08": {
+    "date": "2026-12-01",
+    "title": "翻译能力上限、成本竞争、评价研究",
+    "type": "历史对话摘要",
+    "link": null
+  },
+  "S09": {
+    "date": "2026-12-04及后续",
+    "title": "本地化技术路线与上下文工程",
+    "type": "历史研究材料／AI_Localization_Discussion_Outline.md",
+    "link": null
+  },
+  "S10": {
+    "date": "2026-12-11至12",
+    "title": "EAU 论文与代码审阅",
+    "type": "历史对话摘要",
+    "link": null
+  },
+  "S11": {
+    "date": "2026-12-11",
+    "title": "Anthropic 预训练失对齐研究精读",
+    "type": "历史对话摘要及原始论文链接",
+    "link": null
+  },
+  "S12": {
+    "date": "2026-09-17至27",
+    "title": "以翻译为入口研究 LLM 内部机制",
+    "type": "历史对话摘要",
+    "link": null
+  },
+  "S13": {
+    "date": null,
+    "title": "首版论文库已有索引",
+    "type": "旧索引；无可核验原始对话",
+    "link": null
+  },
+  "S14": {
+    "date": "2026-12-12至13",
+    "title": "NetHack 实验、正确方向表征及行为",
+    "type": "历史对话摘要／Codex 使用记录",
+    "link": null
+  }
+}
