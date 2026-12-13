@@ -1,0 +1,426 @@
+{
+  "total": 47,
+  "saved": 45,
+  "not_downloaded": 2,
+  "records": [
+    {
+      "id": "P001",
+      "title": "Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task",
+      "source_url": "https://arxiv.org/pdf/2210.13382",
+      "status": "saved",
+      "path": "pdfs/01-interpretability-nethack/P001-Emergent-World-Representations-Exploring-a-Sequence-Model-Trained-on-a-Synthetic-Task.pdf",
+      "bytes": 4064326,
+      "sha256": "3a64ec2e9610837e577578397e7fd8b6bb49adbe60bed026a496a94356866391"
+    },
+    {
+      "id": "P002",
+      "title": "Emergent Linear Representations in World Models of Self-Supervised Sequence Models",
+      "source_url": "https://aclanthology.org/2023.blackboxnlp-1.2.pdf",
+      "status": "saved",
+      "path": "pdfs/01-interpretability-nethack/P002-Emergent-Linear-Representations-in-World-Models-of-Self-Supervised-Sequence-Models.pdf",
+      "bytes": 1438930,
+      "sha256": "16da94162fc8e66d253ee9c900b5c68199180ca5264d2b18a2fddbee4089427a"
+    },
+    {
+      "id": "P003",
+      "title": "Playing NetHack with LLMs: Potential & Limitations as Zero-Shot Agents",
+      "source_url": "https://arxiv.org/pdf/2403.00690",
+      "status": "saved",
+      "path": "pdfs/01-interpretability-nethack/P003-Playing-NetHack-with-LLMs-Potential-Limitations-as-Zero-Shot-Agents.pdf",
+      "bytes": 327074,
+      "sha256": "0ef9d68618b70d6ab81073d7a0918c2c1c4354e2b6f776aed8cf514456e91594"
+    },
+    {
+      "id": "P004",
+      "title": "BALROG: Benchmarking Agentic LLM and VLM Reasoning On Games",
+      "source_url": "https://arxiv.org/pdf/2411.13543",
+      "status": "saved",
+      "path": "pdfs/01-interpretability-nethack/P004-BALROG-Benchmarking-Agentic-LLM-and-VLM-Reasoning-On-Games.pdf",
+      "bytes": 4584091,
+      "sha256": "5ce7dedbbc1e912f8185b60ab3b3523e794ca3538903164f53cef2db2402ae72"
+    },
+    {
+      "id": "P005",
+      "title": "How to use and interpret activation patching",
+      "source_url": "https://arxiv.org/pdf/2404.15255",
+      "status": "saved",
+      "path": "pdfs/01-interpretability-nethack/P005-How-to-use-and-interpret-activation-patching.pdf",
+      "bytes": 425830,
+      "sha256": "6c21b4bfe7f5306ca8d3bf9f48c91270ce86ae76fe6e455894bf852b1d8c3025"
+    },
+    {
+      "id": "P006",
+      "title": "Towards Best Practices of Activation Patching in Language Models: Metrics and Methods",
+      "source_url": "https://arxiv.org/pdf/2309.16042",
+      "status": "saved",
+      "path": "pdfs/01-interpretability-nethack/P006-Towards-Best-Practices-of-Activation-Patching-in-Language-Models-Metrics-and-Methods.pdf",
+      "bytes": 1332169,
+      "sha256": "8ba9f928e321ad2f319bf0ac62ae582d8a70befbe88d0f85773302d64252d396"
+    },
+    {
+      "id": "P007",
+      "title": "A Behavioural and Representational Evaluation of Goal-Directedness in Language Model Agents",
+      "source_url": "https://arxiv.org/pdf/2602.08964",
+      "status": "saved",
+      "path": "pdfs/01-interpretability-nethack/P007-A-Behavioural-and-Representational-Evaluation-of-Goal-Directedness-in-Language-Model-Agents.pdf",
+      "bytes": 1376641,
+      "sha256": "93251f01eeec1b47fdbfd2f621d0c7aa2a86237a13270d957e3e1144b85ab718"
+    },
+    {
+      "id": "P008",
+      "title": "Among Us: A Sandbox for Measuring and Detecting Agentic Deception",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/105c4de1195135fae4974aa8c5e27bbf-Paper-Conference.pdf",
+      "status": "saved",
+      "path": "pdfs/01-interpretability-nethack/P008-Among-Us-A-Sandbox-for-Measuring-and-Detecting-Agentic-Deception.pdf",
+      "bytes": 2473488,
+      "sha256": "0418f00dfa30e195fd833a6e6f404ab36c712fea2b17b386e5700003335fb95c"
+    },
+    {
+      "id": "P009",
+      "title": "Represented but Not Used: Value-Policy Dissociation in LLM Agents",
+      "source_url": "https://arxiv.org/pdf/2611.10457",
+      "status": "saved",
+      "path": "pdfs/01-interpretability-nethack/P009-Represented-but-Not-Used-Value-Policy-Dissociation-in-LLM-Agents.pdf",
+      "bytes": 602495,
+      "sha256": "bedf3a7f12d97ee90c6f7fa5ec068c133bc620cb68fa63e0285ef18358f58330"
+    },
+    {
+      "id": "P010",
+      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+      "source_url": "https://arxiv.org/pdf/2612.06161",
+      "status": "saved",
+      "path": "pdfs/01-interpretability-nethack/P010-NetHack-A-Configurable-Environment-for-Long-Horizon-Agent-Research.pdf",
+      "bytes": 571716,
+      "sha256": "c871c78a47609254d9cd527bbe623cc859b99750b46e0ec3046d7706c991de74"
+    },
+    {
+      "id": "P011",
+      "title": "Scaling Laws for Neural Machine Translation",
+      "source_url": "https://arxiv.org/pdf/2109.07740",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P011-Scaling-Laws-for-Neural-Machine-Translation.pdf",
+      "bytes": 16494987,
+      "sha256": "e5669d3f0e5e3bf861c8a6199e5720ab8ee180b517434b1fb8afcf7910085f49"
+    },
+    {
+      "id": "P012",
+      "title": "A Paradigm Shift in Machine Translation: Boosting Translation Performance of Large Language Models",
+      "source_url": "https://arxiv.org/pdf/2309.11674",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P012-A-Paradigm-Shift-in-Machine-Translation-Boosting-Translation-Performance-of-Large-Language-Models.pdf",
+      "bytes": 610799,
+      "sha256": "b7182379ed1443b9d913215c18c5f56414f6601dc17f0eb4f2d0da10a386f046"
+    },
+    {
+      "id": "P013",
+      "title": "MT2: Towards a Multi-Task Machine Translation Model with Translation-Specific In-Context Learning",
+      "source_url": "https://aclanthology.org/2023.emnlp-main.532.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P013-MT2-Towards-a-Multi-Task-Machine-Translation-Model-with-Translation-Specific-In-Context-Learning.pdf",
+      "bytes": 870642,
+      "sha256": "72a1ce2d54e90e36d03c91cc05e48cc5fca1c4977646ee351a0cc8cd77c0b225"
+    },
+    {
+      "id": "P014",
+      "title": "How Much Data is Enough Data? Fine-Tuning Large Language Models for In-House Translation: Performance Evaluation Across Multiple Dataset Sizes",
+      "source_url": "https://aclanthology.org/2024.amta-research.20.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P014-How-Much-Data-is-Enough-Data-Fine-Tuning-Large-Language-Models-for-In-House-Translation-Performance-.pdf",
+      "bytes": 348142,
+      "sha256": "32324841c033f75e3fc38090be8f47e56419e2a12860be73e95f8fb1063b2edc"
+    },
+    {
+      "id": "P015",
+      "title": "Test-Time Scaling of Reasoning Models for Machine Translation",
+      "source_url": "https://aclanthology.org/2026.eacl-long.133.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P015-Test-Time-Scaling-of-Reasoning-Models-for-Machine-Translation.pdf",
+      "bytes": 1758562,
+      "sha256": "c404270c5c1fddab40d47d83ba3c9922a560646d1bb536ceb02a9c2e392af9bb"
+    },
+    {
+      "id": "P016",
+      "title": "Findings of the WMT25 General Machine Translation Shared Task: Time to Stop Evaluating on Easy Test Sets",
+      "source_url": "https://aclanthology.org/2025.wmt-1.22.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P016-Findings-of-the-WMT25-General-Machine-Translation-Shared-Task-Time-to-Stop-Evaluating-on-Easy-Test-S.pdf",
+      "bytes": 3865608,
+      "sha256": "157152ef181c2df57dd6d9ff7c8108c33405852cca75acb461456e1c7fc09539"
+    },
+    {
+      "id": "P017",
+      "title": "Findings of the WMT26 General Machine Translation Shared Task: Contrastive Dynamic Human Evaluation at Scale",
+      "source_url": "https://aclanthology.org/2026.wmt-main.48.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P017-Findings-of-the-WMT26-General-Machine-Translation-Shared-Task-Contrastive-Dynamic-Human-Evaluation-a.pdf",
+      "bytes": 8845261,
+      "sha256": "a5df795fcd2ec146bad4a69483eabfe7210e1f8867326ae1d447945ac1ada004"
+    },
+    {
+      "id": "P018",
+      "title": "Findings of the WMT26 Terminology Translation Task: The Hard Part is Finding the Terms, Not Using Them",
+      "source_url": "https://aclanthology.org/2026.wmt-main.51.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P018-Findings-of-the-WMT26-Terminology-Translation-Task-The-Hard-Part-is-Finding-the-Terms-Not-Using-Them.pdf",
+      "bytes": 724149,
+      "sha256": "d2337c72b1f1035d8a0436c530a4ebfc302b117e7cde4493ee7ee843272934da"
+    },
+    {
+      "id": "P019",
+      "title": "RWS at WMT26 Terminology Translation Task",
+      "source_url": "https://aclanthology.org/2026.wmt-main.112.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P019-RWS-at-WMT26-Terminology-Translation-Task.pdf",
+      "bytes": 230519,
+      "sha256": "7d93816a7a53f07024d31f63afa570cdebcb71ecc81a201d5f59fc44ce217b44"
+    },
+    {
+      "id": "P020",
+      "title": "Fine-Tuning LLMs for Translation: General Forgetting Mitigation Does Not Preserve MT-Specific Instruction Following",
+      "source_url": "https://aclanthology.org/2026.wmt-main.36.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P020-Fine-Tuning-LLMs-for-Translation-General-Forgetting-Mitigation-Does-Not-Preserve-MT-Specific-Instruc.pdf",
+      "bytes": 404497,
+      "sha256": "b9a8014e567534db298962d39d73a2adc15562741226f5fa81a2aa7fe112a177"
+    },
+    {
+      "id": "P021",
+      "title": "TARL: A Terminology-Aware Agentic Repair Loop for Language-Agnostic Translation",
+      "source_url": "https://aclanthology.org/2026.wmt-main.119.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P021-TARL-A-Terminology-Aware-Agentic-Repair-Loop-for-Language-Agnostic-Translation.pdf",
+      "bytes": 265883,
+      "sha256": "e60a54a761bab1ccf398a7ef492d5647212622adcbcf3b5acd6a294d8bd1172e"
+    },
+    {
+      "id": "P022",
+      "title": "Hy-MT3: More Accurate, Robust and Practical Multilingual Translation Models in the Wild",
+      "source_url": "https://arxiv.org/pdf/2611.27673",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P022-Hy-MT3-More-Accurate-Robust-and-Practical-Multilingual-Translation-Models-in-the-Wild.pdf",
+      "bytes": 855441,
+      "sha256": "9152cef2cb96c2a8ecce73f22656a99d4d809a5cc466c242a2e52c3ea189b4d5"
+    },
+    {
+      "id": "P023",
+      "title": "SHIFT: Selected Helpful Informative Frame for Video-guided Machine Translation",
+      "source_url": "https://aclanthology.org/2025.emnlp-main.161.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P023-SHIFT-Selected-Helpful-Informative-Frame-for-Video-guided-Machine-Translation.pdf",
+      "bytes": 1663086,
+      "sha256": "98de807d77cdef0fec14be57d5f06e3af2f6dc19fdd584c07dc804067be18e66"
+    },
+    {
+      "id": "P024",
+      "title": "(Perhaps) Beyond Human Translation: Harnessing Multi-Agent Collaboration for Translating Ultra-Long Literary Texts",
+      "source_url": "https://aclanthology.org/2025.tacl-1.42.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P024-Perhaps-Beyond-Human-Translation-Harnessing-Multi-Agent-Collaboration-for-Translating-Ultra-Long-Lit.pdf",
+      "bytes": 3685767,
+      "sha256": "e49cb937ac2ea8e0a06604d0e72480b2242159ad96d497546d627cd250c95268"
+    },
+    {
+      "id": "P025",
+      "title": "How Good Are LLMs for Literary Translation, Really? Literary Translation Evaluation with Humans and LLMs",
+      "source_url": "https://aclanthology.org/2025.naacl-long.548.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P025-How-Good-Are-LLMs-for-Literary-Translation-Really-Literary-Translation-Evaluation-with-Humans-and-LL.pdf",
+      "bytes": 2348640,
+      "sha256": "467d13b5b22156af596a8ea84f66bc9891dfdfa20955090308aa007e1a1cf753"
+    },
+    {
+      "id": "P026",
+      "title": "Has Machine Translation Evaluation Achieved Human Parity? The Human Reference and the Limits of Progress",
+      "source_url": "https://aclanthology.org/2025.acl-short.63.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P026-Has-Machine-Translation-Evaluation-Achieved-Human-Parity-The-Human-Reference-and-the-Limits-of-Progr.pdf",
+      "bytes": 345122,
+      "sha256": "2ac797568b710285797dbe2e5bd3a71c505a0fd6677e69c42d80587bd37d9cb9"
+    },
+    {
+      "id": "P027",
+      "title": "Validating Quality Estimation in a Computer-Aided Translation Workflow: Speed, Cost and Quality Trade-off",
+      "source_url": "https://aclanthology.org/2021.mtsummit-up.22.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P027-Validating-Quality-Estimation-in-a-Computer-Aided-Translation-Workflow-Speed-Cost-and-Quality-Trade-.pdf",
+      "bytes": 1196250,
+      "sha256": "7ca5d6e1b85e9ccbf5120d216e841551f2240510f1bef807f4abf2cdb3a5d406"
+    },
+    {
+      "id": "P028",
+      "title": "Neural Machine Translation Quality and Post-Editing Performance",
+      "source_url": "https://aclanthology.org/2021.emnlp-main.801.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P028-Neural-Machine-Translation-Quality-and-Post-Editing-Performance.pdf",
+      "bytes": 364000,
+      "sha256": "7c81a3a381a30cf3e0576e4fdd42ca08e5665ecdbea2af63efaf103882557c43"
+    },
+    {
+      "id": "P029",
+      "title": "Translate Smart, not Hard: Cascaded Translation Systems with Quality-Aware Deferral",
+      "source_url": "https://aclanthology.org/2025.emnlp-main.1358.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P029-Translate-Smart-not-Hard-Cascaded-Translation-Systems-with-Quality-Aware-Deferral.pdf",
+      "bytes": 1228477,
+      "sha256": "2331e94feedb2118f974ae1b6e5e4095610dcb5bace1d5c8a08e262b17c63809"
+    },
+    {
+      "id": "P030",
+      "title": "Understanding Pre-Editing for Black-Box Neural Machine Translation",
+      "source_url": "https://aclanthology.org/2021.eacl-main.132.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P030-Understanding-Pre-Editing-for-Black-Box-Neural-Machine-Translation.pdf",
+      "bytes": 492758,
+      "sha256": "e411f3b98b9a628a2fad7006478f9a97756274592b3994d97dda6c113aa1a912"
+    },
+    {
+      "id": "P031",
+      "title": "A Survey of Personalized Large Language Models: Progress and Future Directions",
+      "source_url": "https://arxiv.org/pdf/2502.11528",
+      "status": "saved",
+      "path": "pdfs/03-personalization-memory/P031-A-Survey-of-Personalized-Large-Language-Models-Progress-and-Future-Directions.pdf",
+      "bytes": 3482847,
+      "sha256": "d6650441ee3a21c8f728f927b3195128c249d9520924a7e472254ad0ccbbc293"
+    },
+    {
+      "id": "P032",
+      "title": "Customizing Large Language Model Generation Style using Parameter-Efficient Finetuning",
+      "source_url": "https://aclanthology.org/2024.inlg-main.34.pdf",
+      "status": "saved",
+      "path": "pdfs/03-personalization-memory/P032-Customizing-Large-Language-Model-Generation-Style-using-Parameter-Efficient-Finetuning.pdf",
+      "bytes": 746174,
+      "sha256": "1d5016cffb23b18b07e352fc2273c4d322182d27b6ef6f94b4c9420b15c74430"
+    },
+    {
+      "id": "P033",
+      "title": "User-Specific Dialogue Generation with User Profile-Aware Pre-Training Model and Parameter-Efficient Fine-Tuning",
+      "source_url": "https://arxiv.org/pdf/2409.00887",
+      "status": "saved",
+      "path": "pdfs/03-personalization-memory/P033-User-Specific-Dialogue-Generation-with-User-Profile-Aware-Pre-Training-Model-and-Parameter-Efficient.pdf",
+      "bytes": 893955,
+      "sha256": "d7433597cf3a0d54b4b2e396e1d62d7216869bd918ff4653a80772954ac9b77d"
+    },
+    {
+      "id": "P034",
+      "title": "Personalized LLM for Generating Customized Responses to the Same Query from Different Users",
+      "source_url": "https://arxiv.org/pdf/2412.11736",
+      "status": "saved",
+      "path": "pdfs/03-personalization-memory/P034-Personalized-LLM-for-Generating-Customized-Responses-to-the-Same-Query-from-Different-Users.pdf",
+      "bytes": 2066512,
+      "sha256": "473d6c297c3b10d66ed051777d9deab888c3685063e04fb2ffc2359d0f71b4ba"
+    },
+    {
+      "id": "P035",
+      "title": "Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs",
+      "source_url": "https://arxiv.org/pdf/2502.09597",
+      "status": "saved",
+      "path": "pdfs/03-personalization-memory/P035-Do-LLMs-Recognize-Your-Preferences-Evaluating-Personalized-Preference-Following-in-LLMs.pdf",
+      "bytes": 1650082,
+      "sha256": "b97a81cc6a4263d1cfe9c2aca3b7910ac86d422a294f0ff43f2a3f8bde740c3b"
+    },
+    {
+      "id": "P036",
+      "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+      "source_url": "https://arxiv.org/pdf/2410.10813",
+      "status": "saved",
+      "path": "pdfs/03-personalization-memory/P036-LongMemEval-Benchmarking-Chat-Assistants-on-Long-Term-Interactive-Memory.pdf",
+      "bytes": 749169,
+      "sha256": "05c5d055201466a241a56e082cdd02d39ad566fa04b3804891983e4e069a3fda"
+    },
+    {
+      "id": "P037",
+      "title": "Toward Anthropomorphic Dialogue: A Closed-Loop Framework for Human-Like Chat Generation, Evaluation, and Preference Alignment",
+      "source_url": "https://arxiv.org/pdf/2607.17191",
+      "status": "saved",
+      "path": "pdfs/03-personalization-memory/P037-Toward-Anthropomorphic-Dialogue-A-Closed-Loop-Framework-for-Human-Like-Chat-Generation-Evaluation-an.pdf",
+      "bytes": 1436716,
+      "sha256": "553e21ddc88b7c823d6aab5f0da9a5bbc54f15a9fb17c6bfe64122ad310812e1"
+    },
+    {
+      "id": "P038",
+      "title": "Can Your AI Twin Meet People for You? It Can Hold a Conversation. But What Does It Need to Judge Like You?",
+      "source_url": "https://arxiv.org/pdf/2611.28692",
+      "status": "saved",
+      "path": "pdfs/03-personalization-memory/P038-Can-Your-AI-Twin-Meet-People-for-You-It-Can-Hold-a-Conversation-But-What-Does-It-Need-to-Judge-Like-.pdf",
+      "bytes": 1254441,
+      "sha256": "bfad355014fdae7a30443e6066bd9f4b10fb59e91a57c3f50a0dd312d6e99eb6"
+    },
+    {
+      "id": "P039",
+      "title": "EAU: Environment-Agent-User Co-evolution for Training User-Centric Agents",
+      "source_url": "https://arxiv.org/pdf/2610.16523",
+      "status": "saved",
+      "path": "pdfs/04-agents-alignment/P039-EAU-Environment-Agent-User-Co-evolution-for-Training-User-Centric-Agents.pdf",
+      "bytes": 2226776,
+      "sha256": "3ea1f10e1f1ef8ecfa5fa0933008c3dbdce4e9bca7a8da420d331ff4e264d974"
+    },
+    {
+      "id": "P040",
+      "title": "CoEvolve: Training LLM Agents via Agent-Data Mutual Evolution",
+      "source_url": "https://aclanthology.org/2026.acl-long.1055.pdf",
+      "status": "saved",
+      "path": "pdfs/04-agents-alignment/P040-CoEvolve-Training-LLM-Agents-via-Agent-Data-Mutual-Evolution.pdf",
+      "bytes": 2458281,
+      "sha256": "e72e5097221bebb1c41b594a49ee5aa05fd111441ae4ad379c052ef555045494"
+    },
+    {
+      "id": "P041",
+      "title": "Agent-World: Scaling Real-World Environment Synthesis for Evolving General Agent Intelligence",
+      "source_url": "https://arxiv.org/pdf/2604.18292",
+      "status": "saved",
+      "path": "pdfs/04-agents-alignment/P041-Agent-World-Scaling-Real-World-Environment-Synthesis-for-Evolving-General-Agent-Intelligence.pdf",
+      "bytes": 10405803,
+      "sha256": "d9d803ef67a329f0c8028a3dd2446660f4c6794c137a0a5fae55c6dd385fca63"
+    },
+    {
+      "id": "P042",
+      "title": "Eureka: Human-Level Reward Design via Coding Large Language Models",
+      "source_url": "https://arxiv.org/pdf/2310.12931",
+      "status": "saved",
+      "path": "pdfs/04-agents-alignment/P042-Eureka-Human-Level-Reward-Design-via-Coding-Large-Language-Models.pdf",
+      "bytes": 3896844,
+      "sha256": "aa3b6350a92e4e8b1d894d0879d0af72df2fe76b3fe5d9341151924cb5884f74"
+    },
+    {
+      "id": "P043",
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "source_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "status": "link_only",
+      "reason": "No direct PDF URL in index"
+    },
+    {
+      "id": "P044",
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "source_url": "https://arxiv.org/pdf/2406.09246",
+      "status": "saved",
+      "path": "pdfs/04-agents-alignment/P044-OpenVLA-An-Open-Source-Vision-Language-Action-Model.pdf",
+      "bytes": 13240309,
+      "sha256": "353c37df34458f12f969b14dfd8b77175b727b9cddea7bb891759beddeefe1be"
+    },
+    {
+      "id": "P045",
+      "title": "Episodic oversight in generative AI workflows: A nine-step protocol for preserving human agency (OP-9)",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s12525-026-00915-x.pdf",
+      "status": "saved",
+      "path": "pdfs/05-writing-optimization/P045-Episodic-oversight-in-generative-AI-workflows-A-nine-step-protocol-for-preserving-human-agency-OP-9.pdf",
+      "bytes": 1660247,
+      "sha256": "9e097718d624499f943d9380bd90bf5c91edce1469785c2102a7a9701b117373"
+    },
+    {
+      "id": "P046",
+      "title": "A systematic review of AI-assisted academic writing: Tools, measures, and effects",
+      "source_url": "https://doi.org/10.1016/j.jeap.2026.101726",
+      "status": "link_only",
+      "reason": "No direct PDF URL in index"
+    },
+    {
+      "id": "P047",
+      "title": "Practical Bayesian Optimization of Machine Learning Algorithms",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/05311655a15b75fab86956663e1819cd-Paper.pdf",
+      "status": "saved",
+      "path": "pdfs/05-writing-optimization/P047-Practical-Bayesian-Optimization-of-Machine-Learning-Algorithms.pdf",
+      "bytes": 521672,
+      "sha256": "218a2ffbff18a6bf45132b9137f3a389f60ad4bd164fab5f4805a06b397a2255"
+    }
+  ]
+}

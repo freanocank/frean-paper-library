@@ -1,0 +1,55 @@
+# Original PDF archive
+
+Saved: 45 / 47
+
+Downloads use public publisher/preprint URLs; inaccessible or mismatched files are not replaced with fabricated PDFs.
+
+| ID | Status | File / reason |
+| --- | --- | --- |
+| P001 | saved | [P001.pdf](pdfs/01-interpretability-nethack/P001-Emergent-World-Representations-Exploring-a-Sequence-Model-Trained-on-a-Synthetic-Task.pdf) |
+| P002 | saved | [P002.pdf](pdfs/01-interpretability-nethack/P002-Emergent-Linear-Representations-in-World-Models-of-Self-Supervised-Sequence-Models.pdf) |
+| P003 | saved | [P003.pdf](pdfs/01-interpretability-nethack/P003-Playing-NetHack-with-LLMs-Potential-Limitations-as-Zero-Shot-Agents.pdf) |
+| P004 | saved | [P004.pdf](pdfs/01-interpretability-nethack/P004-BALROG-Benchmarking-Agentic-LLM-and-VLM-Reasoning-On-Games.pdf) |
+| P005 | saved | [P005.pdf](pdfs/01-interpretability-nethack/P005-How-to-use-and-interpret-activation-patching.pdf) |
+| P006 | saved | [P006.pdf](pdfs/01-interpretability-nethack/P006-Towards-Best-Practices-of-Activation-Patching-in-Language-Models-Metrics-and-Methods.pdf) |
+| P007 | saved | [P007.pdf](pdfs/01-interpretability-nethack/P007-A-Behavioural-and-Representational-Evaluation-of-Goal-Directedness-in-Language-Model-Agents.pdf) |
+| P008 | saved | [P008.pdf](pdfs/01-interpretability-nethack/P008-Among-Us-A-Sandbox-for-Measuring-and-Detecting-Agentic-Deception.pdf) |
+| P009 | saved | [P009.pdf](pdfs/01-interpretability-nethack/P009-Represented-but-Not-Used-Value-Policy-Dissociation-in-LLM-Agents.pdf) |
+| P010 | saved | [P010.pdf](pdfs/01-interpretability-nethack/P010-NetHack-A-Configurable-Environment-for-Long-Horizon-Agent-Research.pdf) |
+| P011 | saved | [P011.pdf](pdfs/02-localization-translation/P011-Scaling-Laws-for-Neural-Machine-Translation.pdf) |
+| P012 | saved | [P012.pdf](pdfs/02-localization-translation/P012-A-Paradigm-Shift-in-Machine-Translation-Boosting-Translation-Performance-of-Large-Language-Models.pdf) |
+| P013 | saved | [P013.pdf](pdfs/02-localization-translation/P013-MT2-Towards-a-Multi-Task-Machine-Translation-Model-with-Translation-Specific-In-Context-Learning.pdf) |
+| P014 | saved | [P014.pdf](pdfs/02-localization-translation/P014-How-Much-Data-is-Enough-Data-Fine-Tuning-Large-Language-Models-for-In-House-Translation-Performance-.pdf) |
+| P015 | saved | [P015.pdf](pdfs/02-localization-translation/P015-Test-Time-Scaling-of-Reasoning-Models-for-Machine-Translation.pdf) |
+| P016 | saved | [P016.pdf](pdfs/02-localization-translation/P016-Findings-of-the-WMT25-General-Machine-Translation-Shared-Task-Time-to-Stop-Evaluating-on-Easy-Test-S.pdf) |
+| P017 | saved | [P017.pdf](pdfs/02-localization-translation/P017-Findings-of-the-WMT26-General-Machine-Translation-Shared-Task-Contrastive-Dynamic-Human-Evaluation-a.pdf) |
+| P018 | saved | [P018.pdf](pdfs/02-localization-translation/P018-Findings-of-the-WMT26-Terminology-Translation-Task-The-Hard-Part-is-Finding-the-Terms-Not-Using-Them.pdf) |
+| P019 | saved | [P019.pdf](pdfs/02-localization-translation/P019-RWS-at-WMT26-Terminology-Translation-Task.pdf) |
+| P020 | saved | [P020.pdf](pdfs/02-localization-translation/P020-Fine-Tuning-LLMs-for-Translation-General-Forgetting-Mitigation-Does-Not-Preserve-MT-Specific-Instruc.pdf) |
+| P021 | saved | [P021.pdf](pdfs/02-localization-translation/P021-TARL-A-Terminology-Aware-Agentic-Repair-Loop-for-Language-Agnostic-Translation.pdf) |
+| P022 | saved | [P022.pdf](pdfs/02-localization-translation/P022-Hy-MT3-More-Accurate-Robust-and-Practical-Multilingual-Translation-Models-in-the-Wild.pdf) |
+| P023 | saved | [P023.pdf](pdfs/02-localization-translation/P023-SHIFT-Selected-Helpful-Informative-Frame-for-Video-guided-Machine-Translation.pdf) |
+| P024 | saved | [P024.pdf](pdfs/02-localization-translation/P024-Perhaps-Beyond-Human-Translation-Harnessing-Multi-Agent-Collaboration-for-Translating-Ultra-Long-Lit.pdf) |
+| P025 | saved | [P025.pdf](pdfs/02-localization-translation/P025-How-Good-Are-LLMs-for-Literary-Translation-Really-Literary-Translation-Evaluation-with-Humans-and-LL.pdf) |
+| P026 | saved | [P026.pdf](pdfs/02-localization-translation/P026-Has-Machine-Translation-Evaluation-Achieved-Human-Parity-The-Human-Reference-and-the-Limits-of-Progr.pdf) |
+| P027 | saved | [P027.pdf](pdfs/02-localization-translation/P027-Validating-Quality-Estimation-in-a-Computer-Aided-Translation-Workflow-Speed-Cost-and-Quality-Trade-.pdf) |
+| P028 | saved | [P028.pdf](pdfs/02-localization-translation/P028-Neural-Machine-Translation-Quality-and-Post-Editing-Performance.pdf) |
+| P029 | saved | [P029.pdf](pdfs/02-localization-translation/P029-Translate-Smart-not-Hard-Cascaded-Translation-Systems-with-Quality-Aware-Deferral.pdf) |
+| P030 | saved | [P030.pdf](pdfs/02-localization-translation/P030-Understanding-Pre-Editing-for-Black-Box-Neural-Machine-Translation.pdf) |
+| P031 | saved | [P031.pdf](pdfs/03-personalization-memory/P031-A-Survey-of-Personalized-Large-Language-Models-Progress-and-Future-Directions.pdf) |
+| P032 | saved | [P032.pdf](pdfs/03-personalization-memory/P032-Customizing-Large-Language-Model-Generation-Style-using-Parameter-Efficient-Finetuning.pdf) |
+| P033 | saved | [P033.pdf](pdfs/03-personalization-memory/P033-User-Specific-Dialogue-Generation-with-User-Profile-Aware-Pre-Training-Model-and-Parameter-Efficient.pdf) |
+| P034 | saved | [P034.pdf](pdfs/03-personalization-memory/P034-Personalized-LLM-for-Generating-Customized-Responses-to-the-Same-Query-from-Different-Users.pdf) |
+| P035 | saved | [P035.pdf](pdfs/03-personalization-memory/P035-Do-LLMs-Recognize-Your-Preferences-Evaluating-Personalized-Preference-Following-in-LLMs.pdf) |
+| P036 | saved | [P036.pdf](pdfs/03-personalization-memory/P036-LongMemEval-Benchmarking-Chat-Assistants-on-Long-Term-Interactive-Memory.pdf) |
+| P037 | saved | [P037.pdf](pdfs/03-personalization-memory/P037-Toward-Anthropomorphic-Dialogue-A-Closed-Loop-Framework-for-Human-Like-Chat-Generation-Evaluation-an.pdf) |
+| P038 | saved | [P038.pdf](pdfs/03-personalization-memory/P038-Can-Your-AI-Twin-Meet-People-for-You-It-Can-Hold-a-Conversation-But-What-Does-It-Need-to-Judge-Like-.pdf) |
+| P039 | saved | [P039.pdf](pdfs/04-agents-alignment/P039-EAU-Environment-Agent-User-Co-evolution-for-Training-User-Centric-Agents.pdf) |
+| P040 | saved | [P040.pdf](pdfs/04-agents-alignment/P040-CoEvolve-Training-LLM-Agents-via-Agent-Data-Mutual-Evolution.pdf) |
+| P041 | saved | [P041.pdf](pdfs/04-agents-alignment/P041-Agent-World-Scaling-Real-World-Environment-Synthesis-for-Evolving-General-Agent-Intelligence.pdf) |
+| P042 | saved | [P042.pdf](pdfs/04-agents-alignment/P042-Eureka-Human-Level-Reward-Design-via-Coding-Large-Language-Models.pdf) |
+| P043 | link_only | No direct PDF URL in index |
+| P044 | saved | [P044.pdf](pdfs/04-agents-alignment/P044-OpenVLA-An-Open-Source-Vision-Language-Action-Model.pdf) |
+| P045 | saved | [P045.pdf](pdfs/05-writing-optimization/P045-Episodic-oversight-in-generative-AI-workflows-A-nine-step-protocol-for-preserving-human-agency-OP-9.pdf) |
+| P046 | link_only | No direct PDF URL in index |
+| P047 | saved | [P047.pdf](pdfs/05-writing-optimization/P047-Practical-Bayesian-Optimization-of-Machine-Learning-Algorithms.pdf) |
