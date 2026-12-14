@@ -16,7 +16,7 @@
 | 12-12 · S16 | AskR 的推理奖励 | [P052](./04-agents-alignment.md#p052) · [RLVR from Within: Learning to Ask to Elicit Intrinsic Rewards for Test-Time Reasoning](https://rl-bandits-lab.github.io/AskR/) |
 | 12-12 · S16 | 自动研究中的重复探索 | [P053](./04-agents-alignment.md#p053) · [Search Pathology Diagnosis for Automated Discovery](https://arxiv.org/abs/2612.05687) |
 | 12-13 · S15 | 小说译文的读者偏好 | [P049](./02-localization-translation.md#p049) · [AI translation of literary texts is ’fine’, but readers still prefer human translations](https://aclanthology.org/2026.findings-emnlp.2138/) |
-| 12-14 · S01 | 软件本地化的错词标记 | [P048](./02-localization-translation.md#p048) · [Prompting Large Language Models with Human Error Markings for Self-Correcting Machine Translation](https://aclanthology.org/2024.eamt-1.54/) |
+| 12-13 · S20 | 软件本地化的错词标记 | [P048](./02-localization-translation.md#p048) · [Prompting Large Language Models with Human Error Markings for Self-Correcting Machine Translation](https://aclanthology.org/2024.eamt-1.54/) |
 | 12-14 · S02 | 从反馈历史学习个人偏好 | [P050](./03-personalization-memory.md#p050) · [In-Context Personalized Alignment with Feedback History under Counterfactual Evaluation](https://openreview.net/forum?id=k7CXnlckfS) |
 
 7 月的两个编号来自同一次关于数字偏好的问答。12 月比较智能体研究时，一条回答同时提到了 JAZ、AskR 和 Search Pathology。文献编号沿用入库顺序。
@@ -51,6 +51,7 @@
 
 ## 旧索引核对
 
+- 12 月 13 日的第七稿保留了原始链接，确认了 [P023 · SHIFT](https://aclanthology.org/2025.emnlp-main.161/) 和 [P030 · 译前编辑](https://aclanthology.org/2021.eacl-main.132/) 两条原先按描述匹配的引文。
 - [P012](https://arxiv.org/abs/2309.11674) 对应 ALMA。原先的 Riva Translate 标注有误。
 - [P025](https://aclanthology.org/2025.naacl-long.548/) 由 Zhang 等人发表于 NAACL 2025。原稿比较读者偏好和自动评分时引的是 [P049](https://aclanthology.org/2026.findings-emnlp.2138/)。
 - [P047](https://proceedings.neurips.cc/paper/2012/hash/05311655a15b75fab86956663e1819cd-Abstract.html) 的题录可以核实。找到过超参数与贝叶斯优化的讨论，尚未找到直接点名 Snoek 等人这篇论文的消息。
