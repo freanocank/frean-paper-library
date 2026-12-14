@@ -386,7 +386,9 @@
       "title": "Pretraining Data Can Play a Large Role in Misalignment",
       "source_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
       "status": "link_only",
-      "reason": "No direct PDF URL in index"
+      "reason": "Official HTML full text accessible; no verified original PDF or full-text archive.",
+      "notes_path": "notes/04-agents-alignment/P043-Pretraining-Data-Can-Play-a-Large-Role-in-Misalignment.research-notes.md",
+      "notes_type": "research_notes"
     },
     {
       "id": "P044",
@@ -411,7 +413,9 @@
       "title": "A systematic review of AI-assisted academic writing: Tools, measures, and effects",
       "source_url": "https://doi.org/10.1016/j.jeap.2026.101726",
       "status": "link_only",
-      "reason": "No direct PDF URL in index"
+      "reason": "Publisher abstract accessible; lawful full text not obtained.",
+      "notes_path": "notes/05-writing-optimization/P046-A-systematic-review-of-AI-assisted-academic-writing.source-notes.md",
+      "notes_type": "source_notes"
     },
     {
       "id": "P047",
