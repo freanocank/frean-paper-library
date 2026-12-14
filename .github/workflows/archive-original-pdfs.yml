@@ -84,12 +84,6 @@ jobs:
               lines.append(f"| {r['id']} | {r['status']} | {detail} |")
               print(r["id"], r["status"], r.get("reason", r.get("path", "")))
           (root / "pdf-archive.md").write_text("\n".join(lines)+"\n", encoding="utf-8")
-          readme = root / "README.md"
-          old = readme.read_text(encoding="utf-8")
-          note = "\n\n## 原文 PDF\n\n[PDF 归档及下载状态](pdf-archive.md) · [机器可读清单](pdf-manifest.json)\n\n" + f"已保存原文 PDF {len(saved)} / {len(results)} 项。未成功的条目保留原始链接及原因。\n"
-          marker = "\n\n## 原文 PDF\n"
-          old = old.split(marker, 1)[0].replace("GitHub 版为本地上下文版的精简同步，保留47项核心记录，并未包含 PDF 全文。", "GitHub 版保留47项核心记录，原文 PDF 见独立归档。")
-          readme.write_text(old.rstrip()+note, encoding="utf-8")
           ignore = root / ".gitignore"
           if ignore.exists():
               ignore.write_text("\n".join(s for s in ignore.read_text().splitlines() if s.strip() != "pdfs/")+"\n")
@@ -99,7 +93,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md .gitignore pdf-manifest.json pdf-archive.md
+          git add .gitignore pdf-manifest.json pdf-archive.md
           if [ -d pdfs ]; then git add --force pdfs/; fi
           if ! git diff --cached --quiet; then
             git commit -m "Archive verified original paper PDFs"

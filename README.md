@@ -1,21 +1,32 @@
 # Frean Paper Library
 
-个人研究文献库 · 首批 47 篇论文及技术报告 · 2026-12-14
+English | [简体中文](README_ZH.md)
 
-- [机制可解释性与游戏 Agent（10 项）](papers/01-interpretability-nethack.md)
-- [机器翻译、本地化与微调（20 项）](papers/02-localization-translation.md)
-- [个人风格、对话与长期记忆（8 项）](papers/03-personalization-memory.md)
-- [Agent 自我改进、对齐与具身智能（6 项）](papers/04-agents-alignment.md)
-- [AI 写作与实验方法（3 项）](papers/05-writing-optimization.md)
+I keep the papers I come across alongside the questions that led me to them. Take [Othello-GPT](pdfs/01-interpretability-nethack/P001-Emergent-World-Representations-Exploring-a-Sequence-Model-Trained-on-a-Synthetic-Task.pdf). If I can read the board position from a model’s hidden states, how do I tell whether it uses that information to choose its next move?
 
-[机器可读索引](papers.jsonl) · [历史讨论来源](discussion-sources.json) · [待核实线索](papers/06-pending.md)
+## Find a paper
 
-每项保存题录、原文及可用 PDF 链接、研究内容、当时讨论及未来研究关联。历史会话未完整恢复的部分不编造，阅读状态不默认标为已读。证据等级区分直接讨论、阅读清单、描述匹配、主题关联与待回溯索引。题录为首版整理结果，正式引用前核对原文。GitHub 版保留47项核心记录，原文 PDF 见独立归档。
+[Browse the PDFs by ID](pdf-archive.md) · [Open the PDF folders](pdfs/) · [Check unresolved references](papers/06-pending.md)
 
-后续按 arXiv ID、DOI 或题名去重，增量维护文献与讨论背景。
+The five reading lists are in Chinese. Use the ID in each entry to find the archived copy. For example, search the PDF list for `P001` to find the Othello paper above.
 
-## 原文 PDF
+| Reading list | Entries | Questions I’m exploring |
+| --- | ---: | --- |
+| [Interpretability and game agents](papers/01-interpretability-nethack.md) | 10 | How can I test whether an agent uses its internal map? |
+| [Machine translation, localization and fine-tuning](papers/02-localization-translation.md) | 20 | How much time does a better translation save an editor? |
+| [Personal style, dialogue and long-term memory](papers/03-personalization-memory.md) | 8 | Can a model that sounds like me tell how my reply would change depending on who asked? |
+| [Agent learning, alignment and embodied AI](papers/04-agents-alignment.md) | 6 | Which parts of the training data affect how a model behaves? |
+| [AI-assisted writing and experimental methods](papers/05-writing-optimization.md) | 3 | At what stage of writing does AI help? |
 
-[PDF 归档及下载状态](pdf-archive.md) · [机器可读清单](pdf-manifest.json)
+## Full text and notes
 
-已保存原文 PDF 45 / 47 项。未成功的条目保留原始链接及原因。
+The library has 47 entries, including 45 archived PDFs. Two entries have separate notes.
+
+- **P043 · Pretraining and misalignment** — [Full article on Anthropic’s site](https://alignment.anthropic.com/2026/pretraining-misalignment/) · [Research notes](notes/04-agents-alignment/P043-Pretraining-Data-Can-Play-a-Large-Role-in-Misalignment.research-notes.md)
+- **P046 · AI-assisted academic writing** — [Publisher’s page](https://doi.org/10.1016/j.jeap.2026.101726) · [Notes based on the abstract](notes/05-writing-optimization/P046-A-systematic-review-of-AI-assisted-academic-writing.source-notes.md). I don’t have the full text here.
+
+## Trace a reference
+
+The [catalog](papers.jsonl) records why each item was included. Some came up in conversation, others came from reading lists or related searches. For example, `P001` cites `S04` and `S14`. Look up those IDs in the [discussion index](discussion-sources.json) for dates and topics. Reading status is unconfirmed for all 47 entries. Check the original publication before citing it.
+
+The [PDF manifest](pdf-manifest.json) lists file paths and SHA-256 checksums for the archived copies.
