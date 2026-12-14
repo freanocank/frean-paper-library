@@ -1,18 +1,22 @@
 # AI 写作与实验方法
 
+[返回文献库](../README_ZH.md) · [全部 PDF](../pdf-archive.md) · [来源编号](../discussion-sources.json)
+
+各条目里的问题和研究设想是我收录文章的理由。具体方法和结论请以原文为准。
+
 ## P045 · Episodic oversight in generative AI workflows: A nine-step protocol for preserving human agency (OP-9)
 
 Eylem Taş, Lucas Memmert, Eva Bittner · Electronic Markets 2026
 
-[原文](https://doi.org/10.1007/s12525-026-00915-x) · [PDF](https://link.springer.com/content/pdf/10.1007/s12525-026-00915-x.pdf)
+[原文](https://doi.org/10.1007/s12525-026-00915-x) · [外部 PDF](https://link.springer.com/content/pdf/10.1007/s12525-026-00915-x.pdf) · [库内 PDF](../pdfs/05-writing-optimization/P045-Episodic-oversight-in-generative-AI-workflows-A-nine-step-protocol-for-preserving-human-agency-OP-9.pdf)
 
-**技术内容：** 起草、修改、审核阶段
+如果让 Astra 先写出完整初稿，再交给独立审稿人，哪些写作规则可以省掉？
 
-**讨论证据：** 明确讨论或历史检索支持（S03）
+**研究主题**　起草、修改、审核阶段
 
-**当时的讨论：** 用户想用 Astra 直出文章、独立审稿，减少复杂规则和无效改写。
+**研究关联**　参考阶段分工，不强加冗余流程。
 
-**研究关联：** 参考阶段分工，不强加冗余流程。
+*收录依据 · 有讨论或历史检索记录（S03）*
 
 ---
 
@@ -20,15 +24,15 @@ Eylem Taş, Lucas Memmert, Eva Bittner · Electronic Markets 2026
 
 Qian Meng, Ya-Nan Xie, Dan Lu · Journal of English for Academic Purposes 2026
 
-[原文](https://doi.org/10.1016/j.jeap.2026.101726)
+[原文](https://doi.org/10.1016/j.jeap.2026.101726) · [摘要笔记，未取得全文](../notes/05-writing-optimization/P046-A-systematic-review-of-AI-assisted-academic-writing.source-notes.md)
 
-**技术内容：** AI 辅助学术写作的工具、环节和效果
+AI 能减少多少低价值的逐句校对？写作过程更快，论证本身也会更好吗？
 
-**讨论证据：** 明确讨论或历史检索支持（S03）
+**研究主题**　AI 辅助学术写作的工具、环节和效果
 
-**当时的讨论：** 用户希望高效成文，不承担低价值逐句校对。
+**研究关联**　学术写作不能直接推广至中文个人长文。
 
-**研究关联：** 学术写作不能直接推广至中文个人长文。
+*收录依据 · 有讨论或历史检索记录（S03）*
 
 ---
 
@@ -36,13 +40,12 @@ Qian Meng, Ya-Nan Xie, Dan Lu · Journal of English for Academic Purposes 2026
 
 Jasper Snoek, Hugo Larochelle, Ryan P. Adams · NeurIPS 2012
 
-[原文](https://proceedings.neurips.cc/paper/2012/hash/05311655a15b75fab86956663e1819cd-Abstract.html) · [PDF](https://proceedings.neurips.cc/paper_files/paper/2012/file/05311655a15b75fab86956663e1819cd-Paper.pdf)
+[原文](https://proceedings.neurips.cc/paper/2012/hash/05311655a15b75fab86956663e1819cd-Abstract.html) · [外部 PDF](https://proceedings.neurips.cc/paper_files/paper/2012/file/05311655a15b75fab86956663e1819cd-Paper.pdf) · [库内 PDF](../pdfs/05-writing-optimization/P047-Practical-Bayesian-Optimization-of-Machine-Learning-Algorithms.pdf)
 
-**技术内容：** 贝叶斯优化训练超参数
+旧索引把这篇和翻译模型的验证损失、超参数选择放在一起，原讨论尚未找回。
 
-**讨论证据：** 旧索引待回溯（S13）
+**研究主题**　贝叶斯优化训练超参数
 
-**当时的讨论：** 旧索引关联翻译验证损失及超参数，未恢复具体讨论。
+**研究关联**　探索如何选择翻译模型的训练参数，尚未确认原实验是否采用过这一方法。
 
-**研究关联：** 候选实验方法，找到原记录再补。
-
+*收录依据 · 旧索引，待回查（S13）*

@@ -1,18 +1,22 @@
 # 个人风格、对话与长期记忆
 
+[返回文献库](../README_ZH.md) · [全部 PDF](../pdf-archive.md) · [来源编号](../discussion-sources.json)
+
+各条目里的问题和研究设想是我收录文章的理由。具体方法和结论请以原文为准。
+
 ## P031 · A Survey of Personalized Large Language Models: Progress and Future Directions
 
 Jiahong Liu et al. · 2025 预印本
 
-[原文](https://arxiv.org/abs/2502.11528) · [PDF](https://arxiv.org/pdf/2502.11528)
+[原文](https://arxiv.org/abs/2502.11528) · [外部 PDF](https://arxiv.org/pdf/2502.11528) · [库内 PDF](../pdfs/03-personalization-memory/P031-A-Survey-of-Personalized-Large-Language-Models-Progress-and-Future-Directions.pdf)
 
-**技术内容：** 提示词、参数适配、偏好对齐
+整理个人语料前，得先想清楚哪些用来学表达，哪些留作查阅，哪些值得拿来微调。
 
-**讨论证据：** 明确讨论或历史检索支持（S02）
+**研究主题**　提示词、参数适配、偏好对齐
 
-**当时的讨论：** 用户希望统一语料，先决定数据用途再决定微调。
+**研究关联**　Skill、RAG、LoRA 与长期记忆分工。
 
-**研究关联：** Skill、RAG、LoRA 与长期记忆分工。
+*收录依据 · 有讨论或历史检索记录（S02）*
 
 ---
 
@@ -20,15 +24,15 @@ Jiahong Liu et al. · 2025 预印本
 
 Xinyue Liu, Harshita Diddee, Daphne Ippolito · INLG 2024
 
-[原文](https://aclanthology.org/2024.inlg-main.34/) · [PDF](https://aclanthology.org/2024.inlg-main.34.pdf)
+[原文](https://aclanthology.org/2024.inlg-main.34/) · [外部 PDF](https://aclanthology.org/2024.inlg-main.34.pdf) · [库内 PDF](../pdfs/03-personalization-memory/P032-Customizing-Large-Language-Model-Generation-Style-using-Parameter-Efficient-Finetuning.pdf)
 
-**技术内容：** LoRA 学习作者语言风格
+自然口播、日常聊天和 AI 参与起草的文章，分别能用来学到我表达里的哪一部分？
 
-**讨论证据：** 明确讨论或历史检索支持（S02）
+**研究主题**　LoRA 学习作者语言风格
 
-**当时的讨论：** 用户主要拥有自然口播与聊天，正式文章多为 AI 生成。
+**研究关联**　区分词汇句法风格、内容记忆与书面生成目标。
 
-**研究关联：** 区分词汇句法风格、内容记忆与书面生成目标。
+*收录依据 · 有讨论或历史检索记录（S02）*
 
 ---
 
@@ -36,15 +40,15 @@ Xinyue Liu, Harshita Diddee, Daphne Ippolito · INLG 2024
 
 Atsushi Otsuka et al. · 2024 预印本
 
-[原文](https://arxiv.org/abs/2409.00887) · [PDF](https://arxiv.org/pdf/2409.00887)
+[原文](https://arxiv.org/abs/2409.00887) · [外部 PDF](https://arxiv.org/pdf/2409.00887) · [库内 PDF](../pdfs/03-personalization-memory/P033-User-Specific-Dialogue-Generation-with-User-Profile-Aware-Pre-Training-Model-and-Parameter-Efficient.pdf)
 
-**技术内容：** 小模型、真实用户对话、profile-aware PEFT
+学着回复日常消息，需要 9B 的模型吗？换成 4B、1.5B 或 0.5B 会差多少？
 
-**讨论证据：** 明确讨论或历史检索支持（S02）
+**研究主题**　小模型、真实用户对话、profile-aware PEFT
 
-**当时的讨论：** 用户提出聊天回复任务或无需 9B，可用 4B、1.5B 甚至 0.5B。
+**研究关联**　比较 0.8B/2B/4B、检索和旗舰模型，不能以表层相似代替决策。
 
-**研究关联：** 比较 0.8B/2B/4B、检索和旗舰模型，不能以表层相似代替决策。
+*收录依据 · 有讨论或历史检索记录（S02）*
 
 ---
 
@@ -52,15 +56,15 @@ Atsushi Otsuka et al. · 2024 预印本
 
 Hang Zeng, Chaoyue Niu, Fan Wu, Chengfei Lv, Guihai Chen · 2024 预印本
 
-[原文](https://arxiv.org/abs/2412.11736) · [PDF](https://arxiv.org/pdf/2412.11736)
+[原文](https://arxiv.org/abs/2412.11736) · [外部 PDF](https://arxiv.org/pdf/2412.11736) · [库内 PDF](../pdfs/03-personalization-memory/P034-Personalized-LLM-for-Generating-Customized-Responses-to-the-Same-Query-from-Different-Users.pdf)
 
-**技术内容：** 联系人特异性回复、真实微信、双塔架构；版本题名待核
+不同熟人之间各有各的共同记忆。上下文装不下全部历史时，该挑哪几段？
 
-**讨论证据：** 明确讨论或历史检索支持（S02）
+**研究主题**　联系人特异性回复、真实微信、双塔架构；版本题名待核
 
-**当时的讨论：** 用户认为面对不同熟人拥有独特共同记忆，关系与历史影响回复，无法全部塞进 context。
+**研究关联**　比较联系人身份、关系状态、历史检索的增益。
 
-**研究关联：** 比较联系人身份、关系状态、历史检索的增益。
+*收录依据 · 有讨论或历史检索记录（S02）*
 
 ---
 
@@ -68,15 +72,15 @@ Hang Zeng, Chaoyue Niu, Fan Wu, Chengfei Lv, Guihai Chen · 2024 预印本
 
 Siyan Zhao et al. · ICLR 2025
 
-[原文](https://arxiv.org/abs/2502.09597) · [PDF](https://arxiv.org/pdf/2502.09597)
+[原文](https://arxiv.org/abs/2502.09597) · [外部 PDF](https://arxiv.org/pdf/2502.09597) · [库内 PDF](../pdfs/03-personalization-memory/P035-Do-LLMs-Recognize-Your-Preferences-Evaluating-Personalized-Preference-Following-in-LLMs.pdf)
 
-**技术内容：** PrefEval：长期对话偏好遵循
+同一条偏好，写进技能说明和用它微调模型，哪种办法更管用？
 
-**讨论证据：** 明确讨论或历史检索支持（S02）
+**研究主题**　PrefEval：长期对话偏好遵循
 
-**当时的讨论：** 用户要求以事实判断 Skill 与微调，而非为了训练而训练。
+**研究关联**　区分显隐偏好与真实回复质量。
 
-**研究关联：** 区分显隐偏好与真实回复质量。
+*收录依据 · 有讨论或历史检索记录（S02）*
 
 ---
 
@@ -84,15 +88,15 @@ Siyan Zhao et al. · ICLR 2025
 
 Di Wu et al. · ICLR 2025
 
-[原文](https://arxiv.org/abs/2410.10813) · [PDF](https://arxiv.org/pdf/2410.10813)
+[原文](https://arxiv.org/abs/2410.10813) · [外部 PDF](https://arxiv.org/pdf/2410.10813) · [库内 PDF](../pdfs/03-personalization-memory/P036-LongMemEval-Benchmarking-Chat-Assistants-on-Long-Term-Interactive-Memory.pdf)
 
-**技术内容：** 跨会话记忆、时间推理、知识更新
+跟不同的人说话，要记住不同的事。小模型能记住多少，哪些得临时查？
 
-**讨论证据：** 明确讨论或历史检索支持（S02）
+**研究主题**　跨会话记忆、时间推理、知识更新
 
-**当时的讨论：** 用户指出每次发言须考虑具体关系和独有记忆，质疑小模型能否容纳全部。
+**研究关联**　时间感知检索、关系摘要、近期和历史片段组合。
 
-**研究关联：** 时间感知检索、关系摘要、近期和历史片段组合。
+*收录依据 · 有讨论或历史检索记录（S02）*
 
 ---
 
@@ -100,15 +104,15 @@ Di Wu et al. · ICLR 2025
 
 Wentao Liu et al. · 2026 预印本
 
-[原文](https://arxiv.org/abs/2607.17191) · [PDF](https://arxiv.org/pdf/2607.17191)
+[原文](https://arxiv.org/abs/2607.17191) · [外部 PDF](https://arxiv.org/pdf/2607.17191) · [库内 PDF](../pdfs/03-personalization-memory/P037-Toward-Anthropomorphic-Dialogue-A-Closed-Loop-Framework-for-Human-Like-Chat-Generation-Evaluation-an.pdf)
 
-**技术内容：** AnthroDial：人格、关系、记忆、时机和多轮聊天
+多人、多轮对话里，模型能跟上关系和场景的变化吗？
 
-**讨论证据：** 明确讨论或历史检索支持（S02）
+**研究主题**　AnthroDial：人格、关系、记忆、时机和多轮聊天
 
-**当时的讨论：** 用户明确寻找进入复杂人际场景的个性化聊天模型。
+**研究关联**　复杂对话评测，区分风格和情境适配；数字回原文核对。
 
-**研究关联：** 复杂对话评测，区分风格和情境适配；数字回原文核对。
+*收录依据 · 有讨论或历史检索记录（S02）*
 
 ---
 
@@ -116,13 +120,12 @@ Wentao Liu et al. · 2026 预印本
 
 Wanghao Ye et al. · 2026 预印本
 
-[原文](https://arxiv.org/abs/2611.28692) · [PDF](https://arxiv.org/pdf/2611.28692)
+[原文](https://arxiv.org/abs/2611.28692) · [外部 PDF](https://arxiv.org/pdf/2611.28692) · [库内 PDF](../pdfs/03-personalization-memory/P038-Can-Your-AI-Twin-Meet-People-for-You-It-Can-Hold-a-Conversation-But-What-Does-It-Need-to-Judge-Like-.pdf)
 
-**技术内容：** 说话像本人不等于社交判断像本人
+同一句话换个人来问，模型知道我会怎么回吗？
 
-**讨论证据：** 明确讨论或历史检索支持（S02）
+**研究主题**　说话像本人不等于社交判断像本人
 
-**当时的讨论：** 用户关心面对不同人怎样决定回复，而不仅是词句相似。
+**研究关联**　分别测语言风格、社交判断与关系记忆。
 
-**研究关联：** 分别测语言风格、社交判断与关系记忆。
-
+*收录依据 · 有讨论或历史检索记录（S02）*

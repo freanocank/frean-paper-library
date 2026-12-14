@@ -8,7 +8,7 @@ I keep the papers I come across alongside the questions that led me to them. Tak
 
 [Browse the PDFs by ID](pdf-archive.md) · [Open the PDF folders](pdfs/) · [Check unresolved references](papers/06-pending.md)
 
-The five reading lists are in Chinese. Use the ID in each entry to find the archived copy. For example, search the PDF list for `P001` to find the Othello paper above.
+The five reading lists are in Chinese. Each entry links to the original publication and, where available, the archived PDF. The questions explain why I included the work. For the authors’ findings, follow the source link.
 
 | Reading list | Entries | Questions I’m exploring |
 | --- | ---: | --- |

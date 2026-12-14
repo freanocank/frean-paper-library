@@ -1,18 +1,22 @@
 # Agent 自我改进、对齐与具身智能
 
+[返回文献库](../README_ZH.md) · [全部 PDF](../pdf-archive.md) · [来源编号](../discussion-sources.json)
+
+各条目里的问题和研究设想是我收录文章的理由。具体方法和结论请以原文为准。
+
 ## P039 · EAU: Environment-Agent-User Co-evolution for Training User-Centric Agents
 
 Min Cai et al. · 2026 预印本
 
-[原文](https://arxiv.org/abs/2610.16523) · [PDF](https://arxiv.org/pdf/2610.16523)
+[原文](https://arxiv.org/abs/2610.16523) · [外部 PDF](https://arxiv.org/pdf/2610.16523) · [库内 PDF](../pdfs/04-agents-alignment/P039-EAU-Environment-Agent-User-Co-evolution-for-Training-User-Centric-Agents.pdf)
 
-**技术内容：** Meta-Agent 据反馈修改模拟器、环境、奖励及 RL 配置
+论文提出的做法，公开代码实际实现了多少？哪些结果可以重复验证？
 
-**讨论证据：** 明确讨论或历史检索支持（S10）
+**研究主题**　Meta-Agent 据反馈修改模拟器、环境、奖励及 RL 配置
 
-**当时的讨论：** 用户要求检查 GitHub 实现而非仅看宣传，关注论文原创性。
+**研究关联**　区分研究框架、公开实现与可复现证据。
 
-**研究关联：** 区分研究框架、公开实现与可复现证据。
+*收录依据 · 有讨论或历史检索记录（S10）*
 
 ---
 
@@ -20,15 +24,15 @@ Min Cai et al. · 2026 预印本
 
 Shidong Yang et al. · ACL 2026
 
-[原文](https://aclanthology.org/2026.acl-long.1055/) · [PDF](https://aclanthology.org/2026.acl-long.1055.pdf)
+[原文](https://aclanthology.org/2026.acl-long.1055/) · [外部 PDF](https://aclanthology.org/2026.acl-long.1055.pdf) · [库内 PDF](../pdfs/04-agents-alignment/P040-CoEvolve-Training-LLM-Agents-via-Agent-Data-Mutual-Evolution.pdf)
 
-**技术内容：** 轨迹反馈驱动数据与 Agent 共演化
+从 EAU 的相关工作里找到这篇，没找到单独的讨论记录。
 
-**讨论证据：** 主题关联未确认直接讨论（S10、S13）
+**研究主题**　轨迹反馈驱动数据与 Agent 共演化
 
-**当时的讨论：** EAU 相关工作索引，未恢复独立讨论。
+**研究关联**　补充动态任务合成和自我改进对照。
 
-**研究关联：** 补充动态任务合成和自我改进对照。
+*收录依据 · 关联阅读，未确认单独讨论（S10、S13）*
 
 ---
 
@@ -36,15 +40,15 @@ Shidong Yang et al. · ACL 2026
 
 Guanting Dong et al. · 2026 预印本
 
-[原文](https://arxiv.org/abs/2604.18292) · [PDF](https://arxiv.org/pdf/2604.18292)
+[原文](https://arxiv.org/abs/2604.18292) · [外部 PDF](https://arxiv.org/pdf/2604.18292) · [库内 PDF](../pdfs/04-agents-alignment/P041-Agent-World-Scaling-Real-World-Environment-Synthesis-for-Evolving-General-Agent-Intelligence.pdf)
 
-**技术内容：** 合成可验证环境任务与能力缺口训练
+旧索引把这篇列为 EAU 的相关工作，没找到单独的评语。
 
-**讨论证据：** 主题关联未确认直接讨论（S10、S13）
+**研究主题**　合成可验证环境任务与能力缺口训练
 
-**当时的讨论：** 旧索引关联 EAU，未找到单篇用户观点。
+**研究关联**　比较任务验证、环境合成和反馈速度。
 
-**研究关联：** 比较任务验证、环境合成和反馈速度。
+*收录依据 · 关联阅读，未确认单独讨论（S10、S13）*
 
 ---
 
@@ -52,15 +56,15 @@ Guanting Dong et al. · 2026 预印本
 
 Yecheng Jason Ma et al. · ICLR 2024
 
-[原文](https://arxiv.org/abs/2310.12931) · [PDF](https://arxiv.org/pdf/2310.12931)
+[原文](https://arxiv.org/abs/2310.12931) · [外部 PDF](https://arxiv.org/pdf/2310.12931) · [库内 PDF](../pdfs/04-agents-alignment/P042-Eureka-Human-Level-Reward-Design-via-Coding-Large-Language-Models.pdf)
 
-**技术内容：** 利用 LLM 生成迭代奖励代码
+从 EAU 的相关工作里追到这篇，关注的是奖励怎样生成和验证。
 
-**讨论证据：** 主题关联未确认直接讨论（S10、S13）
+**研究主题**　利用 LLM 生成迭代奖励代码
 
-**当时的讨论：** 旧索引列为 EAU 相关工作。
+**研究关联**　奖励设计与可验证反馈的基线。
 
-**研究关联：** 奖励设计与可验证反馈的基线。
+*收录依据 · 关联阅读，未确认单独讨论（S10、S13）*
 
 ---
 
@@ -68,15 +72,15 @@ Yecheng Jason Ma et al. · ICLR 2024
 
 Jacob Goldman-Wetzler et al. · Anthropic Alignment 2026-12-09
 
-[原文](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+[原文](https://alignment.anthropic.com/2026/pretraining-misalignment/) · [研究笔记](../notes/04-agents-alignment/P043-Pretraining-Data-Can-Play-a-Large-Role-in-Misalignment.research-notes.md)
 
-**技术内容：** 预训练数据消融与失对齐
+预训练数据过滤前后的行为差异怎么测？文中几个概率各自以什么为前提？
 
-**讨论证据：** 明确讨论或历史检索支持（S11）
+**研究主题**　预训练数据消融与失对齐
 
-**当时的讨论：** 用户直接提交原文，要求解释技术和公式。
+**研究关联**　研究训练数据、内部机制和行为变化。
 
-**研究关联：** 研究训练数据、内部机制和行为变化。
+*收录依据 · 有讨论或历史检索记录（S11）*
 
 ---
 
@@ -84,13 +88,12 @@ Jacob Goldman-Wetzler et al. · Anthropic Alignment 2026-12-09
 
 Moo Jin Kim et al. · CoRL 2024
 
-[原文](https://arxiv.org/abs/2406.09246) · [PDF](https://arxiv.org/pdf/2406.09246)
+[原文](https://arxiv.org/abs/2406.09246) · [外部 PDF](https://arxiv.org/pdf/2406.09246) · [库内 PDF](../pdfs/04-agents-alignment/P044-OpenVLA-An-Open-Source-Vision-Language-Action-Model.pdf)
 
-**技术内容：** 开放权重视觉语言动作模型
+通用模型能调用动作接口，和翻译时调用记忆库、术语库有什么相似之处？这是关联阅读，没找到对这篇文章的单独评语。
 
-**讨论证据：** 主题关联未确认直接讨论（S05）
+**研究主题**　开放权重视觉语言动作模型
 
-**当时的讨论：** 用户认为通用模型可调用动作接口，类推 TM/TB；未恢复本篇单独评语。
+**研究关联**　专用模型与通用模型加工具的对照。
 
-**研究关联：** 专用模型与通用模型加工具的对照。
-
+*收录依据 · 关联阅读，未确认单独讨论（S05）*

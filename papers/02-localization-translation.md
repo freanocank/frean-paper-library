@@ -1,18 +1,22 @@
 # 机器翻译、本地化与微调
 
+[返回文献库](../README_ZH.md) · [全部 PDF](../pdf-archive.md) · [来源编号](../discussion-sources.json)
+
+各条目里的问题和研究设想是我收录文章的理由。具体方法和结论请以原文为准。
+
 ## P011 · Scaling Laws for Neural Machine Translation
 
 Behrooz Ghorbani et al. · 2021 预印本
 
-[原文](https://arxiv.org/abs/2109.07740) · [PDF](https://arxiv.org/pdf/2109.07740)
+[原文](https://arxiv.org/abs/2109.07740) · [外部 PDF](https://arxiv.org/pdf/2109.07740) · [库内 PDF](../pdfs/02-localization-translation/P011-Scaling-Laws-for-Neural-Machine-Translation.pdf)
 
-**技术内容：** 模型规模、交叉熵与翻译质量
+模型越大，翻译质量能提高多少？多花的钱到了哪一步就不划算了？
 
-**讨论证据：** 明确讨论或历史检索支持（S08）
+**研究主题**　模型规模、交叉熵与翻译质量
 
-**当时的讨论：** 用户查找翻译能力上限、商业饱和和边际收益证据。
+**研究关联**　区分经验 scaling law、实际人评和商业价值。
 
-**研究关联：** 区分经验 scaling law、实际人评和商业价值。
+*收录依据 · 有讨论或历史检索记录（S08）*
 
 ---
 
@@ -20,15 +24,15 @@ Behrooz Ghorbani et al. · 2021 预印本
 
 Haoran Xu et al. · 2023 预印本
 
-[原文](https://arxiv.org/abs/2309.11674) · [PDF](https://arxiv.org/pdf/2309.11674)
+[原文](https://arxiv.org/abs/2309.11674) · [外部 PDF](https://arxiv.org/pdf/2309.11674) · [库内 PDF](../pdfs/02-localization-translation/P012-A-Paradigm-Shift-in-Machine-Translation-Boosting-Translation-Performance-of-Large-Language-Models.pdf)
 
-**技术内容：** ALMA：单语与高质量平行数据分阶段微调
+做过 4B 模型的翻译微调后，我想知道小模型有多大机会追上通用模型。
 
-**讨论证据：** 明确讨论或历史检索支持（S06、S07）
+**研究主题**　ALMA：单语与高质量平行数据分阶段微调
 
-**当时的讨论：** 用户做过 4B 翻译微调，关心小模型能否追上通用模型。
+**研究关联**　历史微调基线；该 arXiv ID 并非 Riva Translate。
 
-**研究关联：** 历史微调基线；该 arXiv ID 并非 Riva Translate。
+*收录依据 · 有讨论或历史检索记录（S06、S07）*
 
 ---
 
@@ -36,15 +40,15 @@ Haoran Xu et al. · 2023 预印本
 
 Chunyou Li et al. · EMNLP 2023
 
-[原文](https://aclanthology.org/2023.emnlp-main.532/) · [PDF](https://aclanthology.org/2023.emnlp-main.532.pdf)
+[原文](https://aclanthology.org/2023.emnlp-main.532/) · [外部 PDF](https://aclanthology.org/2023.emnlp-main.532.pdf) · [库内 PDF](../pdfs/02-localization-translation/P013-MT2-Towards-a-Multi-Task-Machine-Translation-Model-with-Translation-Specific-In-Context-Learning.pdf)
 
-**技术内容：** 句级、文档级、TM、术语上下文任务统一
+翻译记忆库、术语库和具身智能里的动作接口，能不能都看作模型做决定时可用的上下文？
 
-**讨论证据：** 明确讨论或历史检索支持（S05）
+**研究主题**　句级、文档级、TM、术语上下文任务统一
 
-**当时的讨论：** 用户提出 TM/TB 和具身动作接口都可以看成 context。
+**研究关联**　对照 ICL、检索与 LoRA。
 
-**研究关联：** 对照 ICL、检索与 LoRA。
+*收录依据 · 有讨论或历史检索记录（S05）*
 
 ---
 
@@ -52,15 +56,15 @@ Chunyou Li et al. · EMNLP 2023
 
 Inacio Vieira et al. · AMTA 2024
 
-[原文](https://aclanthology.org/2024.amta-research.20/) · [PDF](https://aclanthology.org/2024.amta-research.20.pdf)
+[原文](https://aclanthology.org/2024.amta-research.20/) · [外部 PDF](https://aclanthology.org/2024.amta-research.20.pdf) · [库内 PDF](../pdfs/02-localization-translation/P014-How-Much-Data-is-Enough-Data-Fine-Tuning-Large-Language-Models-for-In-House-Translation-Performance-.pdf)
 
-**技术内容：** 不同语料规模下的企业翻译微调
+企业翻译项目用了多少数据做微调？和原版相比，译文到底改善了多少？
 
-**讨论证据：** 明确讨论或历史检索支持（S06）
+**研究主题**　不同语料规模下的企业翻译微调
 
-**当时的讨论：** 用户要求实际翻译微调的量化案例与前后比较。
+**研究关联**　设计语料规模、质量与成本曲线。
 
-**研究关联：** 设计语料规模、质量与成本曲线。
+*收录依据 · 有讨论或历史检索记录（S06）*
 
 ---
 
@@ -68,15 +72,15 @@ Inacio Vieira et al. · AMTA 2024
 
 Zihao Li, Shaoxiong Ji, Jörg Tiedemann · EACL 2026
 
-[原文](https://aclanthology.org/2026.eacl-long.133/) · [PDF](https://aclanthology.org/2026.eacl-long.133.pdf)
+[原文](https://aclanthology.org/2026.eacl-long.133/) · [外部 PDF](https://aclanthology.org/2026.eacl-long.133.pdf) · [库内 PDF](../pdfs/02-localization-translation/P015-Test-Time-Scaling-of-Reasoning-Models-for-Machine-Translation.pdf)
 
-**技术内容：** 直接翻译、推理和后编辑的预算
+给通用模型更多推理时间，能不能省掉一部分专门的翻译微调？
 
-**讨论证据：** 明确讨论或历史检索支持（S08）
+**研究主题**　直接翻译、推理和后编辑的预算
 
-**当时的讨论：** 通用模型能否靠推理预算提高翻译，减少专项微调价值？
+**研究关联**　比较质量、推理成本和多步修正。
 
-**研究关联：** 比较质量、推理成本和多步修正。
+*收录依据 · 有讨论或历史检索记录（S08）*
 
 ---
 
@@ -84,15 +88,15 @@ Zihao Li, Shaoxiong Ji, Jörg Tiedemann · EACL 2026
 
 Tom Kocmi et al. · WMT 2025
 
-[原文](https://aclanthology.org/2025.wmt-1.22/) · [PDF](https://aclanthology.org/2025.wmt-1.22.pdf)
+[原文](https://aclanthology.org/2025.wmt-1.22/) · [外部 PDF](https://aclanthology.org/2025.wmt-1.22.pdf) · [库内 PDF](../pdfs/02-localization-translation/P016-Findings-of-the-WMT25-General-Machine-Translation-Shared-Task-Time-to-Stop-Evaluating-on-Easy-Test-S.pdf)
 
-**技术内容：** 测试难度、文档级翻译与人评
+自动评分差不多的两个模型，拿到真实文档里，译员能看出区别吗？
 
-**讨论证据：** 明确讨论或历史检索支持（S07、S08）
+**研究主题**　测试难度、文档级翻译与人评
 
-**当时的讨论：** 用户比较专用与通用模型，关注真实质量而不只自动分数。
+**研究关联**　选取有区分度的盲评集。
 
-**研究关联：** 选取有区分度的盲评集。
+*收录依据 · 有讨论或历史检索记录（S07、S08）*
 
 ---
 
@@ -100,15 +104,15 @@ Tom Kocmi et al. · WMT 2025
 
 Tom Kocmi et al. · WMT 2026
 
-[原文](https://aclanthology.org/2026.wmt-main.48/) · [PDF](https://aclanthology.org/2026.wmt-main.48.pdf)
+[原文](https://aclanthology.org/2026.wmt-main.48/) · [外部 PDF](https://aclanthology.org/2026.wmt-main.48.pdf) · [库内 PDF](../pdfs/02-localization-translation/P017-Findings-of-the-WMT26-General-Machine-Translation-Shared-Task-Contrastive-Dynamic-Human-Evaluation-a.pdf)
 
-**技术内容：** 通用翻译评测与动态人评
+草稿里用 Gemini 的排名讨论通用模型的竞争力。要先核对榜单怎样划分第一梯队。
 
-**讨论证据：** 明确讨论或历史检索支持（S01）
+**研究主题**　通用翻译评测与动态人评
 
-**当时的讨论：** 草稿以 Gemini 排名讨论通用模型竞争力。
+**研究关联**　核对原表和第一梯队统计定义；不推广到全部游戏任务。
 
-**研究关联：** 核对原表和第一梯队统计定义；不推广到全部游戏任务。
+*收录依据 · 有讨论或历史检索记录（S01）*
 
 ---
 
@@ -116,15 +120,15 @@ Tom Kocmi et al. · WMT 2026
 
 Adrian Charkiewicz et al. · WMT 2026
 
-[原文](https://aclanthology.org/2026.wmt-main.51/) · [PDF](https://aclanthology.org/2026.wmt-main.51.pdf)
+[原文](https://aclanthology.org/2026.wmt-main.51/) · [外部 PDF](https://aclanthology.org/2026.wmt-main.51.pdf) · [库内 PDF](../pdfs/02-localization-translation/P018-Findings-of-the-WMT26-Terminology-Translation-Task-The-Hard-Part-is-Finding-the-Terms-Not-Using-Them.pdf)
 
-**技术内容：** 显式术语和双语例句提取
+项目术语一直在变。每次翻译前，从术语库和翻译记忆库里找对词有多难？
 
-**讨论证据：** 明确讨论或历史检索支持（S08、S09）
+**研究主题**　显式术语和双语例句提取
 
-**当时的讨论：** 用户认为动态术语应由 TB/TM 与 context 提供。
+**研究关联**　区分检索召回、术语遵循和整体质量。
 
-**研究关联：** 区分检索召回、术语遵循和整体质量。
+*收录依据 · 有讨论或历史检索记录（S08、S09）*
 
 ---
 
@@ -132,15 +136,15 @@ Adrian Charkiewicz et al. · WMT 2026
 
 Jon Cambra Guinea, Andrea Alfieri · WMT 2026
 
-[原文](https://aclanthology.org/2026.wmt-main.112/) · [PDF](https://aclanthology.org/2026.wmt-main.112.pdf)
+[原文](https://aclanthology.org/2026.wmt-main.112/) · [外部 PDF](https://aclanthology.org/2026.wmt-main.112.pdf) · [库内 PDF](../pdfs/02-localization-translation/P019-RWS-at-WMT26-Terminology-Translation-Task.pdf)
 
-**技术内容：** 提示中注入术语及双语例句
+给模型看术语和双语例句，有多少工作可以省去专项训练？
 
-**讨论证据：** 明确讨论或历史检索支持（S08、S09）
+**研究主题**　提示中注入术语及双语例句
 
-**当时的讨论：** 用户关注上下文能否替代专项训练。
+**研究关联**　作为无微调的术语适配基线。
 
-**研究关联：** 作为无微调的术语适配基线。
+*收录依据 · 有讨论或历史检索记录（S08、S09）*
 
 ---
 
@@ -148,15 +152,15 @@ Jon Cambra Guinea, Andrea Alfieri · WMT 2026
 
 Niklas Scholz et al. · WMT 2026
 
-[原文](https://aclanthology.org/2026.wmt-main.36/) · [PDF](https://aclanthology.org/2026.wmt-main.36.pdf)
+[原文](https://aclanthology.org/2026.wmt-main.36/) · [外部 PDF](https://aclanthology.org/2026.wmt-main.36.pdf) · [库内 PDF](../pdfs/02-localization-translation/P020-Fine-Tuning-LLMs-for-Translation-General-Forgetting-Mitigation-Does-Not-Preserve-MT-Specific-Instruc.pdf)
 
-**技术内容：** 翻译微调和指令遵循退化
+用同一批交付文本，怎么比较微调和补充上下文两种做法？
 
-**讨论证据：** 明确讨论或历史检索支持（S05、S09）
+**研究主题**　翻译微调和指令遵循退化
 
-**当时的讨论：** 微调与上下文增强需要按实际交付比较。
+**研究关联**　对照术语、格式、漏译和语体。
 
-**研究关联：** 对照术语、格式、漏译和语体。
+*收录依据 · 有讨论或历史检索记录（S05、S09）*
 
 ---
 
@@ -164,15 +168,15 @@ Niklas Scholz et al. · WMT 2026
 
 Shivam Mhaskar et al. · WMT 2026
 
-[原文](https://aclanthology.org/2026.wmt-main.119/) · [PDF](https://aclanthology.org/2026.wmt-main.119.pdf)
+[原文](https://aclanthology.org/2026.wmt-main.119/) · [外部 PDF](https://aclanthology.org/2026.wmt-main.119.pdf) · [库内 PDF](../pdfs/02-localization-translation/P021-TARL-A-Terminology-Aware-Agentic-Repair-Loop-for-Language-Agnostic-Translation.pdf)
 
-**技术内容：** 翻译、验证、术语锁定和修复循环
+这篇来自本地化自动检查的阅读清单，没找到单篇评语。
 
-**讨论证据：** 阅读清单或研究材料（S09）
+**研究主题**　翻译、验证、术语锁定和修复循环
 
-**当时的讨论：** 用户倾向 Agentic 本地化及自动检查；未恢复单篇评论。
+**研究关联**　比较错误定位、修复和人工介入。
 
-**研究关联：** 比较错误定位、修复和人工介入。
+*收录依据 · 阅读清单（S09）*
 
 ---
 
@@ -180,15 +184,15 @@ Shivam Mhaskar et al. · WMT 2026
 
 Mao Zheng et al. · 2026 预印本
 
-[原文](https://arxiv.org/abs/2611.27673) · [PDF](https://arxiv.org/pdf/2611.27673)
+[原文](https://arxiv.org/abs/2611.27673) · [外部 PDF](https://arxiv.org/pdf/2611.27673) · [库内 PDF](../pdfs/02-localization-translation/P022-Hy-MT3-More-Accurate-Robust-and-Practical-Multilingual-Translation-Models-in-the-Wild.pdf)
 
-**技术内容：** 专用多语模型及游戏本地化评测
+英德翻译最初考虑继续训练 Hy-MT3，后来把重点放到了通用模型和上下文上。
 
-**讨论证据：** 明确讨论或历史检索支持（S05、S07）
+**研究主题**　专用多语模型及游戏本地化评测
 
-**当时的讨论：** 曾考虑英德继续训练 Hy-MT3，后转向通用模型与 context。
+**研究关联**　比较质量、部署成本、更新速度。
 
-**研究关联：** 比较质量、部署成本、更新速度。
+*收录依据 · 有讨论或历史检索记录（S05、S07）*
 
 ---
 
@@ -196,15 +200,15 @@ Mao Zheng et al. · 2026 预印本
 
 Boyu Guan et al. · EMNLP 2025
 
-[原文](https://aclanthology.org/2025.emnlp-main.161/) · [PDF](https://aclanthology.org/2025.emnlp-main.161.pdf)
+[原文](https://aclanthology.org/2025.emnlp-main.161/) · [外部 PDF](https://aclanthology.org/2025.emnlp-main.161.pdf) · [库内 PDF](../pdfs/02-localization-translation/P023-SHIFT-Selected-Helpful-Informative-Frame-for-Video-guided-Machine-Translation.pdf)
 
-**技术内容：** 按需判断视觉信息并选择关键帧
+草稿里设想给模型一句台词和一段视频，让它自己找相关画面。这篇是按描述找到的候选文献。
 
-**讨论证据：** 描述匹配待确认（S01）
+**研究主题**　按需判断视觉信息并选择关键帧
 
-**当时的讨论：** 草稿想给模型一句台词和整段视频，自动寻找关键画面。
+**研究关联**　候选基线；原稿未列标题，正式引用前确认。
 
-**研究关联：** 候选基线；原稿未列标题，正式引用前确认。
+*收录依据 · 按描述匹配，待确认（S01）*
 
 ---
 
@@ -212,15 +216,15 @@ Boyu Guan et al. · EMNLP 2025
 
 Minghao Wu et al. · TACL 2025
 
-[原文](https://aclanthology.org/2025.tacl-1.42/) · [PDF](https://aclanthology.org/2025.tacl-1.42.pdf)
+[原文](https://aclanthology.org/2025.tacl-1.42/) · [外部 PDF](https://aclanthology.org/2025.tacl-1.42.pdf) · [库内 PDF](../pdfs/02-localization-translation/P024-Perhaps-Beyond-Human-Translation-Harnessing-Multi-Agent-Collaboration-for-Translating-Ultra-Long-Lit.pdf)
 
-**技术内容：** TransAgents 多角色协作翻译长篇文本
+如果 Agent 能直接读项目、查译例、翻译、审校和回写，哪些步骤还需要译员打开传统翻译软件？
 
-**讨论证据：** 明确讨论或历史检索支持（S01、S08）
+**研究主题**　TransAgents 多角色协作翻译长篇文本
 
-**当时的讨论：** 草稿希望 Agent 直接读取项目、查 TM/TB、翻译、审查、回写。
+**研究关联**　对照长文一致性及传统 CAT 界面是否必要。
 
-**研究关联：** 对照长文一致性及传统 CAT 界面是否必要。
+*收录依据 · 有讨论或历史检索记录（S01、S08）*
 
 ---
 
@@ -228,15 +232,15 @@ Minghao Wu et al. · TACL 2025
 
 Ran Zhang, Wei Zhao, Steffen Eger · NAACL 2025
 
-[原文](https://aclanthology.org/2025.naacl-long.548/) · [PDF](https://aclanthology.org/2025.naacl-long.548.pdf)
+[原文](https://aclanthology.org/2025.naacl-long.548/) · [外部 PDF](https://aclanthology.org/2025.naacl-long.548.pdf) · [库内 PDF](../pdfs/02-localization-translation/P025-How-Good-Are-LLMs-for-Literary-Translation-Really-Literary-Translation-Evaluation-with-Humans-and-LL.pdf)
 
-**技术内容：** 文学翻译人评与自动评估
+读者更喜欢的译文，为什么有时自动分反而低？
 
-**讨论证据：** 明确讨论或历史检索支持（S08、S01）
+**研究主题**　文学翻译人评与自动评估
 
-**当时的讨论：** 用户关注读者偏好与自动评分不一致。
+**研究关联**　草稿所称 2026 研究不一定是本篇，不能混同。
 
-**研究关联：** 草稿所称 2026 研究不一定是本篇，不能混同。
+*收录依据 · 有讨论或历史检索记录（S08、S01）*
 
 ---
 
@@ -244,15 +248,15 @@ Ran Zhang, Wei Zhao, Steffen Eger · NAACL 2025
 
 Lorenzo Proietti, Stefano Perrella, Roberto Navigli · ACL 2025
 
-[原文](https://aclanthology.org/2025.acl-short.63/) · [PDF](https://aclanthology.org/2025.acl-short.63.pdf)
+[原文](https://aclanthology.org/2025.acl-short.63/) · [外部 PDF](https://aclanthology.org/2025.acl-short.63.pdf) · [库内 PDF](../pdfs/02-localization-translation/P026-Has-Machine-Translation-Evaluation-Achieved-Human-Parity-The-Human-Reference-and-the-Limits-of-Progr.pdf)
 
-**技术内容：** 自动翻译指标与人类评估基线
+这篇与人评基线有关，没找到单独的讨论记录。
 
-**讨论证据：** 主题关联未确认直接讨论（S08）
+**研究主题**　自动翻译指标与人类评估基线
 
-**当时的讨论：** 历史材料相关，未恢复本篇独立讨论。
+**研究关联**　核查人类基线和置信区间。
 
-**研究关联：** 核查人类基线和置信区间。
+*收录依据 · 关联阅读，未确认单独讨论（S08）*
 
 ---
 
@@ -260,15 +264,15 @@ Lorenzo Proietti, Stefano Perrella, Roberto Navigli · ACL 2025
 
 Fernando Alva-Manchego et al. · MT Summit 2021
 
-[原文](https://aclanthology.org/2021.mtsummit-up.22/) · [PDF](https://aclanthology.org/2021.mtsummit-up.22.pdf)
+[原文](https://aclanthology.org/2021.mtsummit-up.22/) · [外部 PDF](https://aclanthology.org/2021.mtsummit-up.22.pdf) · [库内 PDF](../pdfs/02-localization-translation/P027-Validating-Quality-Estimation-in-a-Computer-Aided-Translation-Workflow-Speed-Cost-and-Quality-Trade-.pdf)
 
-**技术内容：** APE-QUEST 的质量阈值和人工后编辑
+如果只把低分译文交给译员，不同用途的文本该把门槛放在哪儿？
 
-**讨论证据：** 明确讨论或历史检索支持（S01）
+**研究主题**　APE-QUEST 的质量阈值和人工后编辑
 
-**当时的讨论：** 草稿提出按用途设定阈值，只把低分译文交给译员。
+**研究关联**　比较全文复核与风险触发复核的成本、漏检。
 
-**研究关联：** 比较全文复核与风险触发复核的成本、漏检。
+*收录依据 · 有讨论或历史检索记录（S01）*
 
 ---
 
@@ -276,15 +280,15 @@ Fernando Alva-Manchego et al. · MT Summit 2021
 
 Vilém Zouhar et al. · EMNLP 2021
 
-[原文](https://aclanthology.org/2021.emnlp-main.801/) · [PDF](https://aclanthology.org/2021.emnlp-main.801.pdf)
+[原文](https://aclanthology.org/2021.emnlp-main.801/) · [外部 PDF](https://aclanthology.org/2021.emnlp-main.801.pdf) · [库内 PDF](../pdfs/02-localization-translation/P028-Neural-Machine-Translation-Quality-and-Post-Editing-Performance.pdf)
 
-**技术内容：** 机译质量、改动量及实际耗时
+即使每句话都翻对了，译员逐句确认还要花多长时间？
 
-**讨论证据：** 明确讨论或历史检索支持（S01）
+**研究主题**　机译质量、改动量及实际耗时
 
-**当时的讨论：** 草稿指出强制人工确认即使完全正确仍有阅读成本。
+**研究关联**　比较人审工时、自动指标与成本。
 
-**研究关联：** 比较人审工时、自动指标与成本。
+*收录依据 · 有讨论或历史检索记录（S01）*
 
 ---
 
@@ -292,15 +296,15 @@ Vilém Zouhar et al. · EMNLP 2021
 
 António Farinhas et al. · EMNLP 2025
 
-[原文](https://aclanthology.org/2025.emnlp-main.1358/) · [PDF](https://aclanthology.org/2025.emnlp-main.1358.pdf)
+[原文](https://aclanthology.org/2025.emnlp-main.1358/) · [外部 PDF](https://aclanthology.org/2025.emnlp-main.1358.pdf) · [库内 PDF](../pdfs/02-localization-translation/P029-Translate-Smart-not-Hard-Cascaded-Translation-Systems-with-Quality-Aware-Deferral.pdf)
 
-**技术内容：** 小模型翻译、QE 路由到大模型重译
+小模型把意思译反了，句子却很流畅，检查器能发现吗？
 
-**讨论证据：** 明确讨论或历史检索支持（S01）
+**研究主题**　小模型翻译、QE 路由到大模型重译
 
-**当时的讨论：** 草稿担心小模型译反原意却很流畅，检查器误判高分。
+**研究关联**　比较漏检率、重译比例、训练与推理费。
 
-**研究关联：** 比较漏检率、重译比例、训练与推理费。
+*收录依据 · 有讨论或历史检索记录（S01）*
 
 ---
 
@@ -308,13 +312,12 @@ António Farinhas et al. · EMNLP 2025
 
 Rei Miyata, Atsushi Fujita · EACL 2021
 
-[原文](https://aclanthology.org/2021.eacl-main.132/) · [PDF](https://aclanthology.org/2021.eacl-main.132.pdf)
+[原文](https://aclanthology.org/2021.eacl-main.132/) · [外部 PDF](https://aclanthology.org/2021.eacl-main.132.pdf) · [库内 PDF](../pdfs/02-localization-translation/P030-Understanding-Pre-Editing-for-Black-Box-Neural-Machine-Translation.pdf)
 
-**技术内容：** 为改善机译而最小改写原文
+翻译前先改原文，能改善多少译文？更早试译会不会反过来影响创作，是我在草稿里继续追问的事。
 
-**讨论证据：** 描述匹配待确认（S01）
+**研究主题**　为改善机译而最小改写原文
 
-**当时的讨论：** 草稿从源文 pre-editing 推到早期试译与跨语言反馈改变创作。
+**研究关联**　与草稿描述相近，尚未确认是同一项研究。
 
-**研究关联：** 研究描述匹配，正式引用前确认；创作推演属个人假设。
-
+*收录依据 · 按描述匹配，待确认（S01）*
