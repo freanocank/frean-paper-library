@@ -48,8 +48,8 @@ Downloads use public publisher/preprint URLs; inaccessible or mismatched files a
 | P040 | saved | [P040.pdf](pdfs/04-agents-alignment/P040-CoEvolve-Training-LLM-Agents-via-Agent-Data-Mutual-Evolution.pdf) |
 | P041 | saved | [P041.pdf](pdfs/04-agents-alignment/P041-Agent-World-Scaling-Real-World-Environment-Synthesis-for-Evolving-General-Agent-Intelligence.pdf) |
 | P042 | saved | [P042.pdf](pdfs/04-agents-alignment/P042-Eureka-Human-Level-Reward-Design-via-Coding-Large-Language-Models.pdf) |
-| P043 | link_only | No direct PDF URL in index |
+| P043 | link_only | [Official HTML](https://alignment.anthropic.com/2026/pretraining-misalignment/) · [Research notes](notes/04-agents-alignment/P043-Pretraining-Data-Can-Play-a-Large-Role-in-Misalignment.research-notes.md); no original PDF obtained |
 | P044 | saved | [P044.pdf](pdfs/04-agents-alignment/P044-OpenVLA-An-Open-Source-Vision-Language-Action-Model.pdf) |
 | P045 | saved | [P045.pdf](pdfs/05-writing-optimization/P045-Episodic-oversight-in-generative-AI-workflows-A-nine-step-protocol-for-preserving-human-agency-OP-9.pdf) |
-| P046 | link_only | No direct PDF URL in index |
+| P046 | link_only | [DOI](https://doi.org/10.1016/j.jeap.2026.101726) · [Abstract-based source notes](notes/05-writing-optimization/P046-A-systematic-review-of-AI-assisted-academic-writing.source-notes.md); lawful full text not obtained |
 | P047 | saved | [P047.pdf](pdfs/05-writing-optimization/P047-Practical-Bayesian-Optimization-of-Machine-Learning-Algorithms.pdf) |
