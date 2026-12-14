@@ -54,7 +54,7 @@ Atsushi Otsuka et al. · 2024 预印本
 
 ## P034 · Personalized LLM for Generating Customized Responses to the Same Query from Different Users
 
-Hang Zeng, Chaoyue Niu, Fan Wu, Chengfei Lv, Guihai Chen · 2024 预印本
+Hang Zeng, Chaoyue Niu, Fan Wu, Chengfei Lv, Guihai Chen · CIKM 2025（[预印本说明](https://arxiv.org/abs/2412.11736)）
 
 [原文](https://arxiv.org/abs/2412.11736) · [外部 PDF](https://arxiv.org/pdf/2412.11736) · [库内 PDF](../pdfs/03-personalization-memory/P034-Personalized-LLM-for-Generating-Customized-Responses-to-the-Same-Query-from-Different-Users.pdf)
 
@@ -129,3 +129,19 @@ Wanghao Ye et al. · 2026 预印本
 **研究关联**　分别测语言风格、社交判断与关系记忆。
 
 *收录依据 · 有讨论或历史检索记录（S02）*
+
+---
+
+<a id="p050"></a>
+
+## P050 · In-Context Personalized Alignment with Feedback History under Counterfactual Evaluation
+
+Xisen Jin et al. · ICML 2025 · MoFA Workshop
+
+[原文](https://openreview.net/forum?id=k7CXnlckfS) · [讨论所引版本](https://openreview.net/pdf/fc2be18a720940c8a9423e3e86eb4fc65e57cf22.pdf)
+
+把同一个问题交给不同的人，模型能从各自过去的反馈里学会怎样回答吗？
+
+**最早查到的记录**　2026-12-14 · 比较提示、检索和微调时，回答引用了这篇论文的风格偏好分类实验。
+
+*收录依据 · S02 · [回查线索](06-pending.md)*

@@ -1,7 +1,7 @@
 {
-  "total": 47,
+  "total": 57,
   "saved": 45,
-  "not_downloaded": 2,
+  "not_downloaded": 12,
   "records": [
     {
       "id": "P001",
@@ -425,6 +425,76 @@
       "path": "pdfs/05-writing-optimization/P047-Practical-Bayesian-Optimization-of-Machine-Learning-Algorithms.pdf",
       "bytes": 521672,
       "sha256": "218a2ffbff18a6bf45132b9137f3a389f60ad4bd164fab5f4805a06b397a2255"
+    },
+    {
+      "id": "P048",
+      "title": "Prompting Large Language Models with Human Error Markings for Self-Correcting Machine Translation",
+      "source_url": "https://aclanthology.org/2024.eamt-1.54/",
+      "status": "link_only",
+      "reason": "Source linked. No local PDF archived."
+    },
+    {
+      "id": "P049",
+      "title": "AI translation of literary texts is ’fine’, but readers still prefer human translations",
+      "source_url": "https://aclanthology.org/2026.findings-emnlp.2138/",
+      "status": "link_only",
+      "reason": "Source linked. No local PDF archived."
+    },
+    {
+      "id": "P050",
+      "title": "In-Context Personalized Alignment with Feedback History under Counterfactual Evaluation",
+      "source_url": "https://openreview.net/forum?id=k7CXnlckfS",
+      "status": "link_only",
+      "reason": "Source linked. No local PDF archived."
+    },
+    {
+      "id": "P051",
+      "title": "Harness as a Language: A Minimalist Agent Framework With Maximal Expressivity",
+      "source_url": "https://arxiv.org/abs/2609.26891",
+      "status": "link_only",
+      "reason": "Source linked. No local PDF archived."
+    },
+    {
+      "id": "P052",
+      "title": "RLVR from Within: Learning to Ask to Elicit Intrinsic Rewards for Test-Time Reasoning",
+      "source_url": "https://rl-bandits-lab.github.io/AskR/",
+      "status": "link_only",
+      "reason": "Source linked. No local PDF archived."
+    },
+    {
+      "id": "P053",
+      "title": "Search Pathology Diagnosis for Automated Discovery",
+      "source_url": "https://arxiv.org/abs/2612.05687",
+      "status": "link_only",
+      "reason": "Source linked. No local PDF archived."
+    },
+    {
+      "id": "P054",
+      "title": "Beneath the Surface of Chains-of-Thought: A Mechanistic Interpretation of Reasoning Operations in LLMs",
+      "source_url": "https://aclanthology.org/2026.emnlp-main.2644/",
+      "status": "link_only",
+      "reason": "Source linked. No local PDF archived."
+    },
+    {
+      "id": "P055",
+      "title": "Homeopathic Learning: Diluting poisoned fine-tuning data can strengthen its effect",
+      "source_url": "https://arxiv.org/abs/2611.10110",
+      "status": "link_only",
+      "reason": "Source linked. No local PDF archived."
+    },
+    {
+      "id": "P056",
+      "title": "One Token Is Enough: Fingerprinting and Verifying Large Language Models from Single-Token Output Distributions",
+      "source_url": "https://arxiv.org/abs/2607.10252",
+      "status": "link_only",
+      "reason": "Source linked. No local PDF archived."
+    },
+    {
+      "id": "P057",
+      "title": "Deterministic or probabilistic? The psychology of LLMs as random number generators",
+      "source_url": "https://arxiv.org/abs/2502.19965",
+      "status": "link_only",
+      "reason": "Source linked. No local PDF archived."
     }
   ]
 }

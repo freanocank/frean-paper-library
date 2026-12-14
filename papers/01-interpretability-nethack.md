@@ -102,7 +102,7 @@ Fred Zhang, Neel Nanda · ICLR 2024
 
 ## P007 · A Behavioural and Representational Evaluation of Goal-Directedness in Language Model Agents
 
-Raghu Arghal et al. · 2026 预印本
+Raghu Arghal et al. · ICML 2026（[预印本说明](https://arxiv.org/abs/2602.08964)）
 
 [原文](https://arxiv.org/abs/2602.08964) · [外部 PDF](https://arxiv.org/pdf/2602.08964) · [库内 PDF](../pdfs/01-interpretability-nethack/P007-A-Behavioural-and-Representational-Evaluation-of-Goal-Directedness-in-Language-Model-Agents.pdf)
 
@@ -161,3 +161,19 @@ Jonathan Liu, Alex L. Zhang, Seth Karten · 2026 预印本
 **研究关联**　可恢复状态、重复试验和长期决策评估。
 
 *收录依据 · 阅读清单（S04、S14）*
+
+---
+
+<a id="p054"></a>
+
+## P054 · Beneath the Surface of Chains-of-Thought: A Mechanistic Interpretation of Reasoning Operations in LLMs
+
+Seogyeong Jeong et al. · EMNLP 2026
+
+[原文](https://aclanthology.org/2026.emnlp-main.2644/) · [最初讨论的版本](https://arxiv.org/abs/2609.04753v1)
+
+模型写出不同的推理步骤时，内部表征的变化能用字词和位置解释多少？
+
+**最早查到的记录**　2026-09-18 · 学习笔记引用了 2609.04753v1。这里列出后来发表的 EMNLP 版本。
+
+*收录依据 · S17 · [回查线索](06-pending.md)*

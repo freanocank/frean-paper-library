@@ -82,5 +82,35 @@
     "title": "NetHack 实验、正确方向表征及行为",
     "type": "历史对话摘要／Codex 使用记录",
     "link": null
+  },
+  "S15": {
+    "date": "2026-12-13",
+    "title": "文学翻译中的读者偏好与自动评分",
+    "type": "写作讨论，另见 S01 的原稿",
+    "link": null
+  },
+  "S16": {
+    "date": "2026-12-12",
+    "title": "比较同期智能体研究",
+    "type": "同一条回答，列出 JAZ、AskR 和 Search Pathology",
+    "link": null
+  },
+  "S17": {
+    "date": "2026-09-18",
+    "title": "思维链的表征与推理操作",
+    "type": "论文学习讨论及当日笔记",
+    "link": null
+  },
+  "S18": {
+    "date": "2026-11-17",
+    "title": "Homeopathic Learning 与训练数据混合",
+    "type": "研究与写作讨论",
+    "link": null
+  },
+  "S19": {
+    "date": "2026-07-24",
+    "title": "不同模型生成数字时的偏好",
+    "type": "同一条提问引出的两篇论文",
+    "link": null
   }
 }

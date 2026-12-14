@@ -1,6 +1,6 @@
 # Original PDF archive
 
-Saved: 45 / 47
+Saved: 45 / 57
 
 Downloads use public publisher/preprint URLs; inaccessible or mismatched files are not replaced with fabricated PDFs.
 
@@ -53,3 +53,13 @@ Downloads use public publisher/preprint URLs; inaccessible or mismatched files a
 | P045 | saved | [P045.pdf](pdfs/05-writing-optimization/P045-Episodic-oversight-in-generative-AI-workflows-A-nine-step-protocol-for-preserving-human-agency-OP-9.pdf) |
 | P046 | link_only | [DOI](https://doi.org/10.1016/j.jeap.2026.101726) · [Abstract-based source notes](notes/05-writing-optimization/P046-A-systematic-review-of-AI-assisted-academic-writing.source-notes.md); lawful full text not obtained |
 | P047 | saved | [P047.pdf](pdfs/05-writing-optimization/P047-Practical-Bayesian-Optimization-of-Machine-Learning-Algorithms.pdf) |
+| P048 | link_only | [Source](https://aclanthology.org/2024.eamt-1.54/) |
+| P049 | link_only | [Source](https://aclanthology.org/2026.findings-emnlp.2138/) |
+| P050 | link_only | [Source](https://openreview.net/forum?id=k7CXnlckfS) |
+| P051 | link_only | [Source](https://arxiv.org/abs/2609.26891) |
+| P052 | link_only | [Source](https://rl-bandits-lab.github.io/AskR/) |
+| P053 | link_only | [Source](https://arxiv.org/abs/2612.05687) |
+| P054 | link_only | [Source](https://aclanthology.org/2026.emnlp-main.2644/) |
+| P055 | link_only | [Source](https://arxiv.org/abs/2611.10110) |
+| P056 | link_only | [Source](https://arxiv.org/abs/2607.10252) |
+| P057 | link_only | [Source](https://arxiv.org/abs/2502.19965) |

@@ -22,7 +22,7 @@ Behrooz Ghorbani et al. · 2021 预印本
 
 ## P012 · A Paradigm Shift in Machine Translation: Boosting Translation Performance of Large Language Models
 
-Haoran Xu et al. · 2023 预印本
+Haoran Xu et al. · ICLR 2024（[预印本说明](https://arxiv.org/abs/2309.11674)）
 
 [原文](https://arxiv.org/abs/2309.11674) · [外部 PDF](https://arxiv.org/pdf/2309.11674) · [库内 PDF](../pdfs/02-localization-translation/P012-A-Paradigm-Shift-in-Machine-Translation-Boosting-Translation-Performance-of-Large-Language-Models.pdf)
 
@@ -238,9 +238,9 @@ Ran Zhang, Wei Zhao, Steffen Eger · NAACL 2025
 
 **研究主题**　文学翻译人评与自动评估
 
-**研究关联**　草稿所称 2026 研究不一定是本篇，不能混同。
+**研究关联**　原稿里关于读者偏好的引文见 [P049](#p049)。本篇由 Zhang 等人发表于 NAACL 2025。
 
-*收录依据 · 有讨论或历史检索记录（S08、S01）*
+*收录依据 · 有讨论或历史检索记录（S08）*
 
 ---
 
@@ -250,13 +250,13 @@ Lorenzo Proietti, Stefano Perrella, Roberto Navigli · ACL 2025
 
 [原文](https://aclanthology.org/2025.acl-short.63/) · [外部 PDF](https://aclanthology.org/2025.acl-short.63.pdf) · [库内 PDF](../pdfs/02-localization-translation/P026-Has-Machine-Translation-Evaluation-Achieved-Human-Parity-The-Human-Reference-and-the-Limits-of-Progr.pdf)
 
-这篇与人评基线有关，没找到单独的讨论记录。
+12 月 1 日，回答在讨论翻译质量上限时列出这篇论文，建议从第 3 节看人类参照的局限。
 
 **研究主题**　自动翻译指标与人类评估基线
 
 **研究关联**　核查人类基线和置信区间。
 
-*收录依据 · 关联阅读，未确认单独讨论（S08）*
+*收录依据 · 原回答的论文清单或对比表（S08）*
 
 ---
 
@@ -321,3 +321,35 @@ Rei Miyata, Atsushi Fujita · EACL 2021
 **研究关联**　与草稿描述相近，尚未确认是同一项研究。
 
 *收录依据 · 按描述匹配，待确认（S01）*
+
+---
+
+<a id="p048"></a>
+
+## P048 · Prompting Large Language Models with Human Error Markings for Self-Correcting Machine Translation
+
+Nathaniel Berger et al. · EAMT 2024
+
+[原文](https://aclanthology.org/2024.eamt-1.54/)
+
+如果把译员标过的错误也留在翻译记忆库里，下一句能少改几处？
+
+**最早查到的记录**　2026-12-14 · 原稿提到译员标出德语机译里的错词，再检索相似旧例。原稿的链接指向这篇论文。
+
+*收录依据 · S01 · [回查线索](06-pending.md)*
+
+---
+
+<a id="p049"></a>
+
+## P049 · AI translation of literary texts is ’fine’, but readers still prefer human translations
+
+Yves Ferstler et al. · Findings of EMNLP 2026
+
+[原文](https://aclanthology.org/2026.findings-emnlp.2138/) · [预印本](https://arxiv.org/abs/2606.26040)
+
+读者选中的译文和自动评测排在前面的译文，为什么有时会相反？
+
+**最早查到的记录**　2026-12-13 · 先在写作讨论中提到逐段比较小说译文，次日的原稿保留了这段论述。原稿链接指向 Ferstler 等人的论文。
+
+*收录依据 · S15、S01 · [回查线索](06-pending.md)*

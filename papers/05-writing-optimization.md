@@ -49,3 +49,35 @@ Jasper Snoek, Hugo Larochelle, Ryan P. Adams · NeurIPS 2012
 **研究关联**　探索如何选择翻译模型的训练参数，尚未确认原实验是否采用过这一方法。
 
 *收录依据 · 旧索引，待回查（S13）*
+
+---
+
+<a id="p056"></a>
+
+## P056 · One Token Is Enough: Fingerprinting and Verifying Large Language Models from Single-Token Output Distributions
+
+Tomas Bruckner · arXiv · 2026
+
+[原文](https://arxiv.org/abs/2607.10252)
+
+只看许多次回答各自输出的一个词元，能分辨背后的模型吗？
+
+**最早查到的记录**　2026-07-24 · 最初的问题是不同模型各自偏爱哪些数字。回答列出了这篇论文，后来才单独讨论模型指纹。
+
+*收录依据 · S19 · [回查线索](06-pending.md)*
+
+---
+
+<a id="p057"></a>
+
+## P057 · Deterministic or probabilistic? The psychology of LLMs as random number generators
+
+Javier Coronado-Blázquez · arXiv · 2025
+
+[原文](https://arxiv.org/abs/2502.19965)
+
+让模型随便挑一个数，换一种语言或换一个范围，偏好会跟着变吗？
+
+**最早查到的记录**　2026-07-24 · 同一轮回答还引用了这项随机数研究。它和上一篇关注的问题不同。
+
+*收录依据 · S19 · [回查线索](06-pending.md)*

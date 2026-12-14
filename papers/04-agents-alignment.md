@@ -26,13 +26,13 @@ Shidong Yang et al. · ACL 2026
 
 [原文](https://aclanthology.org/2026.acl-long.1055/) · [外部 PDF](https://aclanthology.org/2026.acl-long.1055.pdf) · [库内 PDF](../pdfs/04-agents-alignment/P040-CoEvolve-Training-LLM-Agents-via-Agent-Data-Mutual-Evolution.pdf)
 
-从 EAU 的相关工作里找到这篇，没找到单独的讨论记录。
+12 月 12 日，回答把 CoEvolve 与 EAU 放在一起，比较如何利用训练反馈生成新任务。
 
 **研究主题**　轨迹反馈驱动数据与 Agent 共演化
 
 **研究关联**　补充动态任务合成和自我改进对照。
 
-*收录依据 · 关联阅读，未确认单独讨论（S10、S13）*
+*收录依据 · 原回答的论文清单或对比表（S10、S13、S16）*
 
 ---
 
@@ -42,13 +42,13 @@ Guanting Dong et al. · 2026 预印本
 
 [原文](https://arxiv.org/abs/2604.18292) · [外部 PDF](https://arxiv.org/pdf/2604.18292) · [库内 PDF](../pdfs/04-agents-alignment/P041-Agent-World-Scaling-Real-World-Environment-Synthesis-for-Evolving-General-Agent-Intelligence.pdf)
 
-旧索引把这篇列为 EAU 的相关工作，没找到单独的评语。
+同一张比较表用 Agent-World 说明如何根据能力缺口调整训练环境。
 
 **研究主题**　合成可验证环境任务与能力缺口训练
 
 **研究关联**　比较任务验证、环境合成和反馈速度。
 
-*收录依据 · 关联阅读，未确认单独讨论（S10、S13）*
+*收录依据 · 原回答的论文清单或对比表（S10、S13、S16）*
 
 ---
 
@@ -58,13 +58,13 @@ Yecheng Jason Ma et al. · ICLR 2024
 
 [原文](https://arxiv.org/abs/2310.12931) · [外部 PDF](https://arxiv.org/pdf/2310.12931) · [库内 PDF](../pdfs/04-agents-alignment/P042-Eureka-Human-Level-Reward-Design-via-Coding-Large-Language-Models.pdf)
 
-从 EAU 的相关工作里追到这篇，关注的是奖励怎样生成和验证。
+同一张比较表列出 Eureka，比较用模型生成奖励函数和调整训练环境的区别。
 
 **研究主题**　利用 LLM 生成迭代奖励代码
 
 **研究关联**　奖励设计与可验证反馈的基线。
 
-*收录依据 · 关联阅读，未确认单独讨论（S10、S13）*
+*收录依据 · 原回答的论文清单或对比表（S10、S13、S16）*
 
 ---
 
@@ -97,3 +97,67 @@ Moo Jin Kim et al. · CoRL 2024
 **研究关联**　专用模型与通用模型加工具的对照。
 
 *收录依据 · 关联阅读，未确认单独讨论（S05）*
+
+---
+
+<a id="p051"></a>
+
+## P051 · Harness as a Language: A Minimalist Agent Framework With Maximal Expressivity
+
+Zhening Li et al. · arXiv · 2026
+
+[原文](https://arxiv.org/abs/2609.26891)
+
+框架只提供几个基础操作，智能体自己能搭出哪些工具？
+
+**最早查到的记录**　2026-12-12 · 比较同期论文时，回答将 Harness as a Language 简称为 JAZ，并给出了预印本编号。
+
+*收录依据 · S16 · [回查线索](06-pending.md)*
+
+---
+
+<a id="p052"></a>
+
+## P052 · RLVR from Within: Learning to Ask to Elicit Intrinsic Rewards for Test-Time Reasoning
+
+Kuang-Da Wang et al. · NeurIPS 2026 · Meta-Agents Workshop
+
+[原文](https://rl-bandits-lab.github.io/AskR/) · [作者提供的全文](https://rl-bandits-lab.github.io/AskR/static/pdfs/AskR_paper.pdf)
+
+没有外部标准答案时，模型能借助自己提出的子问题检查推理吗？
+
+**最早查到的记录**　2026-12-12 · 同一次比较中，RLVR from Within 对应作者的 AskR 项目。项目页提供论文全文。
+
+*收录依据 · S16 · [回查线索](06-pending.md)*
+
+---
+
+<a id="p053"></a>
+
+## P053 · Search Pathology Diagnosis for Automated Discovery
+
+Alistair Cheong Liang Chuen et al. · arXiv · 2026
+
+[原文](https://arxiv.org/abs/2612.05687)
+
+一轮实验到底提供了新证据，还是把试过的方案又跑了一遍？
+
+**最早查到的记录**　2026-12-12 · 同一次比较中，Search Pathology 后面附有完整题名和预印本编号。
+
+*收录依据 · S16 · [回查线索](06-pending.md)*
+
+---
+
+<a id="p055"></a>
+
+## P055 · Homeopathic Learning: Diluting poisoned fine-tuning data can strengthen its effect
+
+Matt Clarke et al. · arXiv · 2026
+
+[原文](https://arxiv.org/abs/2611.10110) · [Anthropic 解读](https://alignment.anthropic.com/2026/homeopathic-learning/)
+
+同一批有问题的样本混入正常数据后，为什么有时影响反而更大？
+
+**最早查到的记录**　2026-11-17 · 讨论 Homeopathic Learning 时，原记录同时给出了 Anthropic 的文章和预印本编号。
+
+*收录依据 · S18 · [回查线索](06-pending.md)*
