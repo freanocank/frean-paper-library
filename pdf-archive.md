@@ -1,6 +1,6 @@
 # Original PDF archive
 
-Saved: 48 / 62
+Saved: 51 / 65
 
 Downloads use public publisher/preprint URLs; inaccessible or mismatched files are not replaced with fabricated PDFs.
 
@@ -68,3 +68,6 @@ Downloads use public publisher/preprint URLs; inaccessible or mismatched files a
 | P060 | saved | [P060.pdf](pdfs/03-personalization-memory/P060-TinyStyler-Efficient-Few-Shot-Text-Style-Transfer-with-Authorship-Embeddings.pdf) |
 | P061 | saved | [P061.pdf](pdfs/03-personalization-memory/P061-HyperStyler-Low-resource-Authorship-Style-Transfer-via-Context-aware-Style-Navigation-and-Hypernetwo.pdf) |
 | P062 | saved | [P062.pdf](pdfs/05-writing-optimization/P062-Can-You-Make-It-Sound-Like-You-Post-Editing-LLM-Generated-Text-for-Personal-Style.pdf) |
+| P063 | saved | [P063.pdf](pdfs/03-personalization-memory/P063-Panza-Investigating-the-Feasibility-of-Fully-Local-Personalized-Text-Generation.pdf) |
+| P064 | saved | [P064.pdf](pdfs/03-personalization-memory/P064-Capturing-Classic-Authorial-Style-in-Long-Form-Story-Generation-with-GRPO-Fine-Tuning.pdf) |
+| P065 | saved | [P065.pdf](pdfs/03-personalization-memory/P065-Catch-Me-If-You-Can-Not-Yet-LLMs-Still-Struggle-to-Imitate-the-Implicit-Writing-Styles-of-Everyday-A.pdf) |

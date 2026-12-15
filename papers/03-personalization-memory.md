@@ -4,6 +4,30 @@
 
 各条目里的问题和研究设想是我收录文章的理由。具体方法和结论请以原文为准。
 
+<a id="s23"></a>
+
+## S23 · 微调一个小模型，能比用上写作 Skill 的前沿模型改得更像我吗？
+
+2026 年 12 月 15 日
+
+之前试过给小模型做游戏翻译润色微调。那次实验没能让我确信，微调后的小模型会比前沿模型更好。现在换成我自己的文章，为什么值得再试一次？
+
+这个问题是在整理个人语料时冒出来的。聊天记录里有大量我自己说过的话，过去的改稿里还能看到我删了哪句、又把哪句改了回来。前沿模型用上写作 Skill，也能查找相近的旧稿，参考我确认过的修改意见，再按审稿流程检查一遍。同一批材料，拿去训练能多学到什么？
+
+| 当时追问的问题 | 论文能回答到哪一步 |
+| --- | --- |
+| AI 把我的文字改得太平了，小模型能改回来吗？ | [Small Is Enough](#p059) 用一位作者的科研段落做了这个实验。它没有和整套写作 Skill 对照。 |
+| 改得更像我，会不会连我的意思也改了？ | [TinyStyler](#p060) 的一组对照里，综合分更高的模型，语义相似度反而更低。 |
+| 把过去写过的内容都交给前沿模型，微调还有优势吗？ | [Panza](#p063) 做过很接近的邮件实验。小模型一侧还用了检索，单靠这组结果很难说微调本身贡献了多少。 |
+| 如果换成长文呢？ | [GRPO 长篇故事实验](#p064) 的早期版本把文风、内容和完整性分开打分。正式版换了对照组。 |
+| 聊天记录那么多，直接拿来当范例够吗？ | [Catch Me If You Can?](#p065) 研究了日常作者在不同文体中有多难模仿。它没有验证用聊天记录训练后能否改好文章。 |
+
+**讨论留下的实验设想**　挑几篇双方都没见过的中文初稿，连同各自的修订版一起留出。其余材料供两边使用。一边用微调小模型，另一边用前沿模型和完整的写作 Skill。打乱输出顺序，由我对照初稿盲评。先看事实、立场和语气轻重有没有变，再选哪版更像我，最后记录我改到愿意发表还要动多少处。原稿已经写得合意的段落也要放进去，看看谁知道什么时候该停手。
+
+这五篇论文里没有一篇做完了上面这组对照。哪种方案更适合我的稿子，仍然是个待验证的问题。
+
+---
+
 ## P031 · A Survey of Personalized Large Language Models: Progress and Future Directions
 
 Jiahong Liu et al. · 2025 预印本
@@ -162,7 +186,9 @@ Antorweep Chakravorty · arXiv · 2026 · v2
 
 **研究关联**　研究用一位作者的科研写作比较四种规模的 Qwen2.5。读结果时，我想分开看内容保留、作者风格和读者感受到的 AI 痕迹。
 
-*收录依据 · 2026-12-15 · S22*
+**[S23 追问](#s23)**　作者用 73 段原文构造了 219 对样本，训练模型把 AI 改过的段落还原成作者的写法。这里有个收集语料时容易忽略的区别。原文能告诉模型我怎么写，改前改后的配对还能告诉它，我会把哪些改动撤回。实验中的配对是反向构造的，和本人实际做过的修改仍有区别。
+
+*收录依据 · 2026-12-15 · S22、[S23](#s23)*
 
 ---
 
@@ -180,7 +206,9 @@ Zachary Horvitz, Ajay Patel, Kanishk Singh, Chris Callison-Burch, Kathleen McKeo
 
 **研究关联**　这篇论文把作者风格向量交给专门的改写模型。我想知道，原稿的主题换了之后，模型还能保留哪些用词和句式。
 
-*收录依据 · 2026-12-15 · S22*
+**[S23 追问](#s23)**　表 2 的 Random 子集里，未重排的 TinyStyler 在 JOINT 上高于 GPT-4 Turbo（0.40 对 0.33），语义相似度 SIM 却更低（0.59 对 0.71）。这是 Reddit 文本上的作者向量迁移实验。给一个人单独训练 LoRA 能否得到同样的结果，还要另测。
+
+*收录依据 · 2026-12-15 · S22、[S23](#s23)*
 
 ---
 
@@ -199,3 +227,61 @@ Jongkyung Shin, Minguk Jeon, Chan Woo Park, Chiehyeon Lim · EMNLP 2026
 **研究关联**　论文把选择风格和实现风格分成两步。可以据此比较两种做法，一种给出统一的作者特征，另一种按语境挑选参考表达。
 
 *收录依据 · 2026-12-15 · S22*
+
+---
+
+<a id="p063"></a>
+
+## P063 · Panza: Investigating the Feasibility of Fully-Local Personalized Text Generation
+
+Armand Nicolicioiu, Eugenia Iofinova, Andrej Jovanovic, Eldar Kurtic, Mahdi Nikdan, Ilia Markov, Andrei Panferov, Nir Shavit, Dan Alistarh · Conference on Parsimony and Learning 2026 · PMLR 328 · pp. 104–130
+
+[正式发表版](https://proceedings.mlr.press/v328/nicolicioiu26a.html) · [讨论所引预印本](https://arxiv.org/abs/2407.10994v4) · [外部 PDF](https://raw.githubusercontent.com/mlresearch/v328/main/assets/nicolicioiu26a/nicolicioiu26a.pdf) · [库内 PDF](../pdfs/03-personalization-memory/P063-Panza-Investigating-the-Feasibility-of-Fully-Local-Personalized-Text-Generation.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改） · [PMLR 出版协议](https://proceedings.mlr.press/pmlr-license-agreement.html)
+
+把一个人过去的邮件都给 GPT-4o 看，它能写得和用这些邮件训练过的模型一样像本人吗？
+
+**研究主题**　本地个性化邮件生成中的微调与检索
+
+**研究关联**　正式版表 10 用两位用户的历史邮件做对照。Panza 在两位用户的 BLEU 和 MAUVE 上都高于拿到邮件历史的 GPT-4o。Panza 同时用了微调和检索，这张表也没有让两位用户盲选更愿意发出哪封邮件。要分清训练的贡献，可以再给两边相同的检索结果。
+
+**版本说明**　讨论时引用的预印本题为 *Panza: Design and Analysis of a Fully-Local Personalized Text Writing Assistant*。其中的表 11 对应正式版表 10。
+
+*收录依据 · 2026-12-15 · [S23](#s23)*
+
+---
+
+<a id="p064"></a>
+
+## P064 · Capturing Classic Authorial Style in Long-Form Story Generation with GRPO Fine-Tuning
+
+Jinlong Liu, Mohammed Bahja, Venelin Kovatchev, Mark Lee · CoNLL 2026 · pp. 526–543
+
+[正式发表版](https://aclanthology.org/2026.conll-main.31/) · [讨论所引预印本](https://arxiv.org/html/2512.05747v1) · [外部 PDF](https://aclanthology.org/2026.conll-main.31.pdf) · [库内 PDF](../pdfs/03-personalization-memory/P064-Capturing-Classic-Authorial-Style-in-Long-Form-Story-Generation-with-GRPO-Fine-Tuning.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+专门奖励模型模仿作家，故事会写得更像那位作家吗？情节还能讲完整吗？
+
+**研究主题**　长篇故事生成中的作者风格、内容与完整性
+
+**研究关联**　这项研究让模型模仿经典作家写故事。用来评估个人润色时，我更关心模型为了写得像我，会不会删掉推理中很重要的一步，或把一句猜测写成定论。
+
+**版本说明**　讨论中的数字来自 [arXiv v1 表 3](https://arxiv.org/html/2512.05747v1)。8B 模型的风格分为 0.628，高于 GPT-4o 的 0.510 和 Claude 4 的 0.450，但内容和完整性两项低于 GPT-4o。CoNLL 正式版改用开放权重模型作对照，没有这组比较。引用这些数字时应注明 v1。
+
+*收录依据 · 2026-12-15 · [S23](#s23)*
+
+---
+
+<a id="p065"></a>
+
+## P065 · Catch Me If You Can? Not Yet: LLMs Still Struggle to Imitate the Implicit Writing Styles of Everyday Authors
+
+Zhengxiang Wang, Nafis Irtiza Tripto, Solha Park, Zhenzhen Li, Jiawei Zhou · Findings of EMNLP 2025 · pp. 10040–10055
+
+[正式发表版](https://aclanthology.org/2025.findings-emnlp.532/) · [外部 PDF](https://aclanthology.org/2025.findings-emnlp.532.pdf) · [库内 PDF](../pdfs/03-personalization-memory/P065-Catch-Me-If-You-Can-Not-Yet-LLMs-Still-Struggle-to-Imitate-the-Implicit-Writing-Styles-of-Everyday-A.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+模型看过几段我写的文字，换个话题以后，还能模仿那些连我自己都没总结过的习惯吗？
+
+**研究主题**　少样本提示下日常作者的隐性写作风格
+
+**研究关联**　研究覆盖四百多位作者，比较新闻、邮件、博客和论坛等文体。给出少量范例后，模型模仿非正式表达仍有困难。论文没有直接测试微调。对个人语料库来说，可以把聊天、随笔和正式文章分开评，额外测一次只给聊天范例时，文章会被改成什么样。
+
+*收录依据 · 2026-12-15 · [S23](#s23)*

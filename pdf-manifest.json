@@ -1,6 +1,6 @@
 {
-  "total": 62,
-  "saved": 48,
+  "total": 65,
+  "saved": 51,
   "not_downloaded": 14,
   "records": [
     {
@@ -538,6 +538,33 @@
       "path": "pdfs/05-writing-optimization/P062-Can-You-Make-It-Sound-Like-You-Post-Editing-LLM-Generated-Text-for-Personal-Style.pdf",
       "bytes": 1459874,
       "sha256": "0297fbbcb3ef043585f4dc0ff6efa11ffcbf80a9fe829649ace9c043293a6bb0"
+    },
+    {
+      "id": "P063",
+      "title": "Panza: Investigating the Feasibility of Fully-Local Personalized Text Generation",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v328/main/assets/nicolicioiu26a/nicolicioiu26a.pdf",
+      "status": "saved",
+      "path": "pdfs/03-personalization-memory/P063-Panza-Investigating-the-Feasibility-of-Fully-Local-Personalized-Text-Generation.pdf",
+      "bytes": 1047485,
+      "sha256": "578171e1d98599278fad5211342dfd6802c65a7df704827c71d650df55ee72f1"
+    },
+    {
+      "id": "P064",
+      "title": "Capturing Classic Authorial Style in Long-Form Story Generation with GRPO Fine-Tuning",
+      "source_url": "https://aclanthology.org/2026.conll-main.31.pdf",
+      "status": "saved",
+      "path": "pdfs/03-personalization-memory/P064-Capturing-Classic-Authorial-Style-in-Long-Form-Story-Generation-with-GRPO-Fine-Tuning.pdf",
+      "bytes": 531122,
+      "sha256": "ed9d2fef93eb41141d198b2607af4860186c8c550715f8481e5f62ecfb775aa8"
+    },
+    {
+      "id": "P065",
+      "title": "Catch Me If You Can? Not Yet: LLMs Still Struggle to Imitate the Implicit Writing Styles of Everyday Authors",
+      "source_url": "https://aclanthology.org/2025.findings-emnlp.532.pdf",
+      "status": "saved",
+      "path": "pdfs/03-personalization-memory/P065-Catch-Me-If-You-Can-Not-Yet-LLMs-Still-Struggle-to-Imitate-the-Implicit-Writing-Styles-of-Everyday-A.pdf",
+      "bytes": 1197499,
+      "sha256": "56a41f93ec5ccd9ff2ba2b2c7409a705f150d0f96aed11aca36e88f4ddde9b42"
     }
   ]
 }
