@@ -81,3 +81,21 @@ Javier Coronado-Blázquez · arXiv · 2025
 **最早查到的记录**　2026-07-24 · 同一轮回答还引用了这项随机数研究。它和上一篇关注的问题不同。
 
 *收录依据 · S19 · [回查线索](06-pending.md)*
+
+---
+
+<a id="p062"></a>
+
+## P062 · Can You Make It Sound Like You? Post-Editing LLM-Generated Text for Personal Style
+
+Connor Baumler, Calvin Bao, Huy Nghiem, Xinchen Yang, Marine Carpuat, Hal Daumé III · ACL 2026 · Long Papers
+
+[原文](https://aclanthology.org/2026.acl-long.2030/) · [外部 PDF](https://aclanthology.org/2026.acl-long.2030.pdf) · [库内 PDF](../pdfs/05-writing-optimization/P062-Can-You-Make-It-Sound-Like-You-Post-Editing-LLM-Generated-Text-for-Personal-Style.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+一篇 AI 初稿经作者亲手改过，作者觉得像自己写的，和独立写作留下的风格特征能对得上吗？
+
+**研究主题**　作者修改 AI 初稿后的风格变化
+
+**研究关联**　这项研究比较了独立写作、模型初稿和人工修改稿。整理个人写作样本时，可以分开记录作者对改动的认可和文本与独立写作的相似程度。
+
+*收录依据 · 2026-12-15 · S22*

@@ -1,7 +1,7 @@
 {
-  "total": 58,
-  "saved": 45,
-  "not_downloaded": 13,
+  "total": 62,
+  "saved": 48,
+  "not_downloaded": 14,
   "records": [
     {
       "id": "P001",
@@ -504,6 +504,40 @@
       "reason": "Official publisher article and PDF URLs verified. The article is CC BY-NC-ND 4.0; this repository records the source and independent notes only. The PDF binary could not be retrieved in this session, so no local PDF is claimed.",
       "notes_path": "notes/02-localization-translation/P058-AERC-High-Difficulty-English-Reading-Comprehension.research-notes.md",
       "notes_type": "research_notes"
+    },
+    {
+      "id": "P059",
+      "title": "Small Is Enough: Per-User Style Rewriting of AI-Edited Text via LoRA Adapters",
+      "source_url": "https://arxiv.org/pdf/2607.29238v2",
+      "status": "link_only",
+      "reason": "Official PDF linked. The arXiv record lists its nonexclusive distribution license."
+    },
+    {
+      "id": "P060",
+      "title": "TinyStyler: Efficient Few-Shot Text Style Transfer with Authorship Embeddings",
+      "source_url": "https://arxiv.org/pdf/2406.15586v2",
+      "status": "saved",
+      "path": "pdfs/03-personalization-memory/P060-TinyStyler-Efficient-Few-Shot-Text-Style-Transfer-with-Authorship-Embeddings.pdf",
+      "bytes": 1107641,
+      "sha256": "372f549bc462e298861dc78d0ac2455abc5c734c63c55434fb234b5f052e00c3"
+    },
+    {
+      "id": "P061",
+      "title": "HyperStyler: Low-resource Authorship Style Transfer via Context-aware Style Navigation and Hypernetworks",
+      "source_url": "https://aclanthology.org/2026.emnlp-main.1045.pdf",
+      "status": "saved",
+      "path": "pdfs/03-personalization-memory/P061-HyperStyler-Low-resource-Authorship-Style-Transfer-via-Context-aware-Style-Navigation-and-Hypernetwo.pdf",
+      "bytes": 745742,
+      "sha256": "54a6dc6ed86b848843e0b7b99bcf747da838839259135a5d1aa079f2fce0d8e6"
+    },
+    {
+      "id": "P062",
+      "title": "Can You Make It Sound Like You? Post-Editing LLM-Generated Text for Personal Style",
+      "source_url": "https://aclanthology.org/2026.acl-long.2030.pdf",
+      "status": "saved",
+      "path": "pdfs/05-writing-optimization/P062-Can-You-Make-It-Sound-Like-You-Post-Editing-LLM-Generated-Text-for-Personal-Style.pdf",
+      "bytes": 1459874,
+      "sha256": "0297fbbcb3ef043585f4dc0ff6efa11ffcbf80a9fe829649ace9c043293a6bb0"
     }
   ]
 }

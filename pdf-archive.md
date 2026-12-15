@@ -1,6 +1,6 @@
 # Original PDF archive
 
-Saved: 45 / 58
+Saved: 48 / 62
 
 Downloads use public publisher/preprint URLs; inaccessible or mismatched files are not replaced with fabricated PDFs.
 
@@ -64,4 +64,7 @@ Downloads use public publisher/preprint URLs; inaccessible or mismatched files a
 | P056 | link_only | [Source](https://arxiv.org/abs/2607.10252) |
 | P057 | link_only | [Source](https://arxiv.org/abs/2502.19965) |
 | P058 | link_only | [Publisher article](https://www.nature.com/articles/s41598-026-66422-3) · [Publisher PDF](https://www.nature.com/articles/s41598-026-66422-3.pdf) · [Research notes](notes/02-localization-translation/P058-AERC-High-Difficulty-English-Reading-Comprehension.research-notes.md); PDF binary not archived |
-
+| P059 | link_only | [arXiv v2](https://arxiv.org/abs/2607.29238v2) · [Official PDF](https://arxiv.org/pdf/2607.29238v2) |
+| P060 | saved | [P060.pdf](pdfs/03-personalization-memory/P060-TinyStyler-Efficient-Few-Shot-Text-Style-Transfer-with-Authorship-Embeddings.pdf) |
+| P061 | saved | [P061.pdf](pdfs/03-personalization-memory/P061-HyperStyler-Low-resource-Authorship-Style-Transfer-via-Context-aware-Style-Navigation-and-Hypernetwo.pdf) |
+| P062 | saved | [P062.pdf](pdfs/05-writing-optimization/P062-Can-You-Make-It-Sound-Like-You-Post-Editing-LLM-Generated-Text-for-Personal-Style.pdf) |

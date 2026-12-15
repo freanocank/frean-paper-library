@@ -145,3 +145,57 @@ Xisen Jin et al. · ICML 2025 · MoFA Workshop
 **最早查到的记录**　2026-12-14 · 比较提示、检索和微调时，回答引用了这篇论文的风格偏好分类实验。
 
 *收录依据 · S02 · [回查线索](06-pending.md)*
+
+---
+
+<a id="p059"></a>
+
+## P059 · Small Is Enough: Per-User Style Rewriting of AI-Edited Text via LoRA Adapters
+
+Antorweep Chakravorty · arXiv · 2026 · v2
+
+[原文](https://arxiv.org/abs/2607.29238v2) · [外部 PDF](https://arxiv.org/pdf/2607.29238v2) · [arXiv 分发许可](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
+
+把同一批 AI 改写稿交给不同大小的模型，哪一个既能保住原意，又能改回作者自己的口吻？
+
+**研究主题**　个人润色模型的参数规模与 LoRA 微调
+
+**研究关联**　研究用一位作者的科研写作比较四种规模的 Qwen2.5。读结果时，我想分开看内容保留、作者风格和读者感受到的 AI 痕迹。
+
+*收录依据 · 2026-12-15 · S22*
+
+---
+
+<a id="p060"></a>
+
+## P060 · TinyStyler: Efficient Few-Shot Text Style Transfer with Authorship Embeddings
+
+Zachary Horvitz, Ajay Patel, Kanishk Singh, Chris Callison-Burch, Kathleen McKeown, Zhou Yu · Findings of EMNLP 2024 · arXiv v2
+
+[正式发表版](https://aclanthology.org/2024.findings-emnlp.781/) · [arXiv v2](https://arxiv.org/abs/2406.15586v2) · [外部 PDF](https://arxiv.org/pdf/2406.15586v2) · [库内 PDF](../pdfs/03-personalization-memory/P060-TinyStyler-Efficient-Few-Shot-Text-Style-Transfer-with-Authorship-Embeddings.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+只给几段参考文字，一个小模型能学到多少个人表达习惯？
+
+**研究主题**　少样本风格迁移与作者向量
+
+**研究关联**　这篇论文把作者风格向量交给专门的改写模型。我想知道，原稿的主题换了之后，模型还能保留哪些用词和句式。
+
+*收录依据 · 2026-12-15 · S22*
+
+---
+
+<a id="p061"></a>
+
+## P061 · HyperStyler: Low-resource Authorship Style Transfer via Context-aware Style Navigation and Hypernetworks
+
+Jongkyung Shin, Minguk Jeon, Chan Woo Park, Chiehyeon Lim · EMNLP 2026
+
+[原文](https://aclanthology.org/2026.emnlp-main.1045/) · [外部 PDF](https://aclanthology.org/2026.emnlp-main.1045.pdf) · [库内 PDF](../pdfs/03-personalization-memory/P061-HyperStyler-Low-resource-Authorship-Style-Transfer-via-Context-aware-Style-Navigation-and-Hypernetwo.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+同一个人回复朋友和解释技术问题时，用词和节奏都可能不同。模型能否根据眼前的内容，判断该参考哪种写法？
+
+**研究主题**　按上下文选择作者的表达方式
+
+**研究关联**　论文把选择风格和实现风格分成两步。可以据此比较两种做法，一种给出统一的作者特征，另一种按语境挑选参考表达。
+
+*收录依据 · 2026-12-15 · S22*
