@@ -1,7 +1,7 @@
 {
-  "total": 57,
+  "total": 58,
   "saved": 45,
-  "not_downloaded": 12,
+  "not_downloaded": 13,
   "records": [
     {
       "id": "P001",
@@ -495,6 +495,15 @@
       "source_url": "https://arxiv.org/abs/2502.19965",
       "status": "link_only",
       "reason": "Source linked. No local PDF archived."
+    },
+    {
+      "id": "P058",
+      "title": "Enhancing LLM generalization to high-difficulty reading comprehension through fine-tuning with intermediate-complexity data",
+      "source_url": "https://www.nature.com/articles/s41598-026-66422-3.pdf",
+      "status": "link_only",
+      "reason": "Official publisher article and PDF URLs verified. The article is CC BY-NC-ND 4.0; this repository records the source and independent notes only. The PDF binary could not be retrieved in this session, so no local PDF is claimed.",
+      "notes_path": "notes/02-localization-translation/P058-AERC-High-Difficulty-English-Reading-Comprehension.research-notes.md",
+      "notes_type": "research_notes"
     }
   ]
 }

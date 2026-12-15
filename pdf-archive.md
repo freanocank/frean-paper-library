@@ -1,6 +1,6 @@
 # Original PDF archive
 
-Saved: 45 / 57
+Saved: 45 / 58
 
 Downloads use public publisher/preprint URLs; inaccessible or mismatched files are not replaced with fabricated PDFs.
 
@@ -63,3 +63,5 @@ Downloads use public publisher/preprint URLs; inaccessible or mismatched files a
 | P055 | link_only | [Source](https://arxiv.org/abs/2611.10110) |
 | P056 | link_only | [Source](https://arxiv.org/abs/2607.10252) |
 | P057 | link_only | [Source](https://arxiv.org/abs/2502.19965) |
+| P058 | link_only | [Publisher article](https://www.nature.com/articles/s41598-026-66422-3) · [Publisher PDF](https://www.nature.com/articles/s41598-026-66422-3.pdf) · [Research notes](notes/02-localization-translation/P058-AERC-High-Difficulty-English-Reading-Comprehension.research-notes.md); PDF binary not archived |
+

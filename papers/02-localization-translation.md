@@ -353,3 +353,20 @@ Yves Ferstler et al. · Findings of EMNLP 2026
 **最早查到的记录**　2026-12-13 · 先在写作讨论中提到逐段比较小说译文，次日的原稿保留了这段论述。原稿链接指向 Ferstler 等人的论文。
 
 *收录依据 · S15、S20、S01 · [回查线索](06-pending.md)*
+
+---
+
+## P058 · Enhancing LLM generalization to high-difficulty reading comprehension through fine-tuning with intermediate-complexity data
+
+Kunpeng Zhou, Kun Wang, Tao Wu, Jia Zhang · Scientific Reports 16, Article 37588 (2026)
+
+[原文](https://www.nature.com/articles/s41598-026-66422-3) · [出版方 PDF](https://www.nature.com/articles/s41598-026-66422-3.pdf) · [AERC 数据集](https://github.com/zhoukunpeng504/aerc-dataset) · [独立研读笔记](../notes/02-localization-translation/P058-AERC-High-Difficulty-English-Reading-Comprehension.research-notes.md)
+
+用 RACE 这样的中等难度阅读理解数据微调，能否提高模型在 TEM8/CATTI 高难度阅读题上的表现？这种跨难度迁移能否帮助我们观察翻译微调对其他语言任务的影响？
+
+**研究主题**　AERC 高难度英语阅读理解基准、LoRA、跨数据集迁移与数据规模效应。
+
+**研究关联**　作为英德翻译微调的外部英语阅读理解评估工具；不把 AERC 分数当作翻译质量指标，也不把同域 MRC 迁移外推为通用能力迁移。
+
+*收录依据 · 当前对话精读与归档（S21）*
+
