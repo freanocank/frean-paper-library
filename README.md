@@ -6,6 +6,8 @@ I keep the papers I come across alongside the questions that led me to them. Tak
 
 [Can a fine-tuned small model edit more like me than a frontier model with a writing Skill? Five papers and an experiment to try (in Chinese)](papers/03-personalization-memory.md#s23)
 
+[Do game strings influence one another when translated together? 12 papers (in Chinese)](papers/02-localization-translation.md#s24)
+
 ## Find a paper
 
 [Browse the PDFs by ID](pdf-archive.md) · [Open the PDF folders](pdfs/) · [Trace the 13 original leads](papers/06-pending.md)
@@ -15,14 +17,14 @@ The five reading lists are in Chinese. Each entry links to the original publicat
 | Reading list | Entries | Questions I’m exploring |
 | --- | ---: | --- |
 | [Interpretability and game agents](papers/01-interpretability-nethack.md) | 11 | How can I test whether an agent uses its internal map? |
-| [Machine translation, localization and fine-tuning](papers/02-localization-translation.md) | 23 | How much time does a better translation save an editor? |
+| [Machine translation, localization and fine-tuning](papers/02-localization-translation.md) | 35 | How much time does a better translation save an editor? |
 | [Personal style, dialogue and long-term memory](papers/03-personalization-memory.md) | 15 | Can a model that sounds like me tell how my reply would change depending on who asked? |
 | [Agent learning, alignment and embodied AI](papers/04-agents-alignment.md) | 10 | Which parts of the training data affect how a model behaves? |
 | [AI-assisted writing and experimental methods](papers/05-writing-optimization.md) | 6 | At what stage of writing does AI help? |
 
 ## Full text and notes
 
-Of the 65 entries, 51 have archived PDFs. Eleven link to the original source and three include separate research notes.
+Of the 77 entries, 62 have archived PDFs. Twelve link to the original source and three include separate research notes.
 
 - **P043 · Pretraining and misalignment** — [Full article on Anthropic’s site](https://alignment.anthropic.com/2026/pretraining-misalignment/) · [Research notes](notes/04-agents-alignment/P043-Pretraining-Data-Can-Play-a-Large-Role-in-Misalignment.research-notes.md)
 - **P058 · High-difficulty English reading comprehension** — [Publisher article](https://www.nature.com/articles/s41598-026-66422-3) · [Research notes](notes/02-localization-translation/P058-AERC-High-Difficulty-English-Reading-Comprehension.research-notes.md). The publisher PDF is linked but not archived locally.
@@ -30,6 +32,6 @@ Of the 65 entries, 51 have archived PDFs. Eleven link to the original source and
 
 ## Trace a reference
 
-The [catalog](papers.jsonl) records why each item was included. Some came up in conversation, others came from reading lists or related searches. For example, `P001` cites `S04` and `S14`. Look up those IDs in the [discussion index](discussion-sources.json) for dates and topics. Titles and first authors have been checked against source records. Conversation dates reflect the records located so far. Reading status remains unconfirmed for all 65 entries. Check the original publication before citing it.
+The [catalog](papers.jsonl) records why each item was included. Some came up in conversation, others came from reading lists or related searches. For example, `P001` cites `S04` and `S14`. Look up those IDs in the [discussion index](discussion-sources.json) for dates and topics. Titles and first authors have been checked against source records. Conversation dates reflect the records located so far. Reading status remains unconfirmed for all 77 entries. Check the original publication before citing it.
 
 The [PDF manifest](pdf-manifest.json) lists file paths and SHA-256 checksums for the archived copies.

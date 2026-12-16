@@ -1,7 +1,7 @@
 {
-  "total": 65,
-  "saved": 51,
-  "not_downloaded": 14,
+  "total": 77,
+  "saved": 62,
+  "not_downloaded": 15,
   "records": [
     {
       "id": "P001",
@@ -565,6 +565,112 @@
       "path": "pdfs/03-personalization-memory/P065-Catch-Me-If-You-Can-Not-Yet-LLMs-Still-Struggle-to-Imitate-the-Implicit-Writing-Styles-of-Everyday-A.pdf",
       "bytes": 1197499,
       "sha256": "56a41f93ec5ccd9ff2ba2b2c7409a705f150d0f96aed11aca36e88f4ddde9b42"
+    },
+    {
+      "id": "P066",
+      "title": "Efficient but Vulnerable: Benchmarking and Defending LLM Batch Prompting Attack",
+      "source_url": "https://aclanthology.org/2025.findings-acl.245.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P066-Efficient-but-Vulnerable-Benchmarking-and-Defending-LLM-Batch-Prompting-Attack.pdf",
+      "bytes": 892205,
+      "sha256": "b5c986ee2cc829868516035d749b96720cef267d7933d15d3c2d9c18973e432a"
+    },
+    {
+      "id": "P067",
+      "title": "Written Once, Read Differently: How Language Models’ Own Answers Steer Their Next Ones",
+      "source_url": "https://arxiv.org/pdf/2611.03198",
+      "status": "link_only",
+      "reason": "arXiv non-exclusive distribution license. See original PDF."
+    },
+    {
+      "id": "P068",
+      "title": "The Intrusion Pathway: How Non-Evidential Context Degrades Language Model Performance",
+      "source_url": "https://arxiv.org/pdf/2611.07778",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P068-The-Intrusion-Pathway-How-Non-Evidential-Context-Degrades-Language-Model-Performance.pdf",
+      "bytes": 1521383,
+      "sha256": "8f6493a56b6c3736344bf6dfd8c365cbfc00950f22c10e7b4ec81284d1075f28"
+    },
+    {
+      "id": "P069",
+      "title": "Llama See, Llama Do: A Mechanistic Perspective on Contextual Entrainment and Distraction in LLMs",
+      "source_url": "https://aclanthology.org/2025.acl-long.791.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P069-Llama-See-Llama-Do-A-Mechanistic-Perspective-on-Contextual-Entrainment-and-Distraction-in-LLMs.pdf",
+      "bytes": 707599,
+      "sha256": "a0d7440e70f8a27c023b916e27ff0a26ea882e1bc992d8ca1c8a41c021768847"
+    },
+    {
+      "id": "P070",
+      "title": "Analyzing the Attention Heads for Pronoun Disambiguation in Context-aware Machine Translation Models",
+      "source_url": "https://aclanthology.org/2025.coling-main.424.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P070-Analyzing-the-Attention-Heads-for-Pronoun-Disambiguation-in-Context-aware-Machine-Translation-Models.pdf",
+      "bytes": 17720457,
+      "sha256": "bf80db70bf9befe034caca4638b75225ccd0c5b777c0a2ea6410f647fb388877"
+    },
+    {
+      "id": "P071",
+      "title": "Translation Heads: Disentangling meaning from language in LLM-based machine translation",
+      "source_url": "https://arxiv.org/pdf/2602.04613",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P071-Translation-Heads-Disentangling-meaning-from-language-in-LLM-based-machine-translation.pdf",
+      "bytes": 9644857,
+      "sha256": "5dd1e013f8a3cf6b906248032301511f592525eece3207653fc486d0f03f0755"
+    },
+    {
+      "id": "P072",
+      "title": "Batch Prompting: Efficient Inference with Large Language Model APIs",
+      "source_url": "https://aclanthology.org/2023.emnlp-industry.74.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P072-Batch-Prompting-Efficient-Inference-with-Large-Language-Model-APIs.pdf",
+      "bytes": 472281,
+      "sha256": "42fa50be6869698b223e0f20a715617d84bb9f8c42a86b9fb1cf80662c8870dd"
+    },
+    {
+      "id": "P073",
+      "title": "Priming Neural Machine Translation",
+      "source_url": "https://aclanthology.org/2020.wmt-1.63.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P073-Priming-Neural-Machine-Translation.pdf",
+      "bytes": 534671,
+      "sha256": "274f22a9ca4d60705dc6d3d24f234f00fa97abcb16a236a747bec282246304f0"
+    },
+    {
+      "id": "P074",
+      "title": "Evaluating Discourse Phenomena in Neural Machine Translation",
+      "source_url": "https://aclanthology.org/N18-1118.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P074-Evaluating-Discourse-Phenomena-in-Neural-Machine-Translation.pdf",
+      "bytes": 313000,
+      "sha256": "f1c645cd0a79d2dfbb9525d9e4041d5d3456f83e63cb427089443594d65b2f0c"
+    },
+    {
+      "id": "P075",
+      "title": "Measuring and Increasing Context Usage in Context-Aware Machine Translation",
+      "source_url": "https://aclanthology.org/2021.acl-long.505.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P075-Measuring-and-Increasing-Context-Usage-in-Context-Aware-Machine-Translation.pdf",
+      "bytes": 381171,
+      "sha256": "480bffc4bf608b6efd7b9cc70c6849a1e4b4e2482bb808029ba6194768a84294"
+    },
+    {
+      "id": "P076",
+      "title": "Paying More Attention to Source Context: Mitigating Unfaithful Translations from Large Language Model",
+      "source_url": "https://aclanthology.org/2024.findings-acl.821.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P076-Paying-More-Attention-to-Source-Context-Mitigating-Unfaithful-Translations-from-Large-Language-Model.pdf",
+      "bytes": 1135925,
+      "sha256": "f14c306ded6698c9ae1682487ed0e1a9442a99e46d94810abc37017beb62a7a7"
+    },
+    {
+      "id": "P077",
+      "title": "Context-Aware or Context-Insensitive? Assessing LLMs’ Performance in Document-Level Translation",
+      "source_url": "https://aclanthology.org/2025.mtsummit-1.10.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P077-Context-Aware-or-Context-Insensitive-Assessing-LLMs-Performance-in-Document-Level-Translation.pdf",
+      "bytes": 302518,
+      "sha256": "0cbc0af9434eb25a1bbeba4565f3d09376e40610423afc852e7d0eb74742b339"
     }
   ]
 }

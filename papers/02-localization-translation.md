@@ -370,3 +370,205 @@ Kunpeng Zhou, Kun Wang, Tao Wu, Jia Zhang · Scientific Reports 16, Article 3758
 
 *收录依据 · 当前对话精读与归档（S21）*
 
+
+---
+
+<a id="s24"></a>
+
+# 几条游戏文本一起翻译，会互相影响吗？
+
+一批文本共用项目资料，可以少发几遍相同的内容。可在模型写到第十条时，前九条译文也已经出现在它能读到的上下文里。怎么判断它沿用了项目术语，还是碰巧重复了刚写过的词？
+
+先看 [P066](#p066) 和 [P067](#p067)，两篇分别动了另一条输入和前一个答案。[P068](#p068) 到 [P071](#p071) 讨论怎样验证内部机制。[P072](#p072) 起是批量提示和翻译上下文的研究。
+
+<a id="p066"></a>
+
+## P066 · Efficient but Vulnerable: Benchmarking and Defending LLM Batch Prompting Attack
+
+Murong Yue, Ziyu Yao · ACL Findings 2025
+
+[原文](https://aclanthology.org/2025.findings-acl.245/) · [外部 PDF](https://aclanthology.org/2025.findings-acl.245.pdf) · [库内 PDF](../pdfs/02-localization-translation/P066-Efficient-but-Vulnerable-Benchmarking-and-Defending-LLM-Batch-Prompting-Attack.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+同一批里有一条指令写给了所有问题，其他答案会受影响吗？
+
+**研究主题**　批量提示中的指令干扰
+
+**研究关联**　附录 H 固定第一题答案，改动另一题里的指令，再逐个替换注意力头的激活。普通译文没有这类指令，是否会引起类似干扰还需要另测。
+
+*收录依据 · 2026-12-17 · [S24](#s24)*
+
+<a id="p067"></a>
+
+## P067 · Written Once, Read Differently: How Language Models’ Own Answers Steer Their Next Ones
+
+Marcus Armstrong · arXiv 2611.03198 · 2026
+
+[原文](https://arxiv.org/abs/2611.03198) · [外部 PDF](https://arxiv.org/pdf/2611.03198)
+
+模型刚答过一道题，这个回答会改变它对下一题的判断吗？
+
+**研究主题**　先前回答对后续判断的影响
+
+**研究关联**　作者强制第一问回答 Yes 或 No，比较同一对象的第二问。多轮问答给出了控制前一个答案的办法，单次生成多条译文仍需单独验证。
+
+*收录依据 · 2026-12-17 · [S24](#s24)*
+
+<a id="p068"></a>
+
+## P068 · The Intrusion Pathway: How Non-Evidential Context Degrades Language Model Performance
+
+Dikshant Kukreja, Gautam Gupta, Avni Mittal, Avinash Anand, Kritarth Prasad, Zhengkui Wang, Timothy Liu, Rajiv Ratn Shah, Aik Beng Ng, Simon See, Erik Cambria · arXiv 2611.07778 · 2026
+
+[原文](https://arxiv.org/abs/2611.07778) · [外部 PDF](https://arxiv.org/pdf/2611.07778) · [库内 PDF](../pdfs/02-localization-translation/P068-The-Intrusion-Pathway-How-Non-Evidential-Context-Degrades-Language-Model-Performance.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+一段话连备选答案都没提到，为什么还会干扰判断？
+
+**研究主题**　无关上下文与有效证据
+
+**研究关联**　作者在事实回忆等任务上区分两类注意力头。翻译里，同一个词可能反复出现却指向不同事物，这类干扰值得另测。
+
+*收录依据 · 2026-12-17 · [S24](#s24)*
+
+<a id="p069"></a>
+
+## P069 · Llama See, Llama Do: A Mechanistic Perspective on Contextual Entrainment and Distraction in LLMs
+
+Jingcheng Niu, Xingdi Yuan, Tong Wang, Hamidreza Saghir, Amir H. Abdi · ACL 2025
+
+[原文](https://aclanthology.org/2025.acl-long.791/) · [外部 PDF](https://aclanthology.org/2025.acl-long.791.pdf) · [库内 PDF](../pdfs/02-localization-translation/P069-Llama-See-Llama-Do-A-Mechanistic-Perspective-on-Contextual-Entrainment-and-Distraction-in-LLMs.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+某个词出现过一次，模型就更愿意再写一次吗？
+
+**研究主题**　上下文中出现过的词元
+
+**研究关联**　作者用随机词元和注意力头干预检验复现偏好。统计术语一致性时，还要检查同一个词在两处的意思是否相同。
+
+*收录依据 · 2026-12-17 · [S24](#s24)*
+
+<a id="p070"></a>
+
+## P070 · Analyzing the Attention Heads for Pronoun Disambiguation in Context-aware Machine Translation Models
+
+Paweł Mąka, Yusuf Can Semerci, Jan Scholtes, Gerasimos Spanakis · COLING 2025
+
+[原文](https://aclanthology.org/2025.coling-main.424/) · [外部 PDF](https://aclanthology.org/2025.coling-main.424.pdf) · [库内 PDF](../pdfs/02-localization-translation/P070-Analyzing-the-Attention-Heads-for-Pronoun-Disambiguation-in-Context-aware-Machine-Translation-Models.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+译代词时，模型会回看上句的原文还是译文？
+
+**研究主题**　代词消歧与注意力头
+
+**研究关联**　作者在英德和英法翻译中修改注意力分数。一个注意力头看向先行词，未必意味着它改变了代词的选择。
+
+*收录依据 · 2026-12-17 · [S24](#s24)*
+
+<a id="p071"></a>
+
+## P071 · Translation Heads: Disentangling meaning from language in LLM-based machine translation
+
+Théo Lasnier, Armel Randy Zebaze, Djamé Seddah, Rachel Bawden, Benoît Sagot · ICML 2026 · PMLR 306
+
+[原文](https://proceedings.mlr.press/v306/lasnier26a.html) · [外部 PDF](https://arxiv.org/pdf/2602.04613) · [预印本来源](https://arxiv.org/abs/2602.04613v2) · [库内预印本](../pdfs/02-localization-translation/P071-Translation-Heads-Disentangling-meaning-from-language-in-LLM-based-machine-translation.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+模型用对了语言，却译错了意思，这两件事能分开查吗？
+
+**研究主题**　整句翻译中的语言选择与语义保持
+
+**研究关联**　研究分别干预两类翻译功能。检查批量译文时，语言正确和意思准确也应分开记录。
+
+*收录依据 · 2026-12-17 · [S24](#s24)*
+
+<a id="p072"></a>
+
+## P072 · Batch Prompting: Efficient Inference with Large Language Model APIs
+
+Zhoujun Cheng, Jungo Kasai, Tao Yu · EMNLP Industry 2023
+
+[原文](https://aclanthology.org/2023.emnlp-industry.74/) · [外部 PDF](https://aclanthology.org/2023.emnlp-industry.74.pdf) · [库内 PDF](../pdfs/02-localization-translation/P072-Batch-Prompting-Efficient-Inference-with-Large-Language-Model-APIs.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+为了少发几遍相同的提示词，把哪些任务放在一起更合适？
+
+**研究主题**　批量提示与分组
+
+**研究关联**　第 4.2 节比较相似、多样和随机分组。作者提出前面答案可能引起错误传播，实验没有单独验证这条解释。
+
+*收录依据 · 2026-12-17 · [S24](#s24)*
+
+<a id="p073"></a>
+
+## P073 · Priming Neural Machine Translation
+
+Minh Quang Pham, Jitao Xu, Josep M. Crego, François Yvon, Jean Senellart · WMT 2020
+
+[原文](https://aclanthology.org/2020.wmt-1.63/) · [外部 PDF](https://aclanthology.org/2020.wmt-1.63.pdf) · [库内 PDF](../pdfs/02-localization-translation/P073-Priming-Neural-Machine-Translation.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+翻译前先看相似译文，什么时候能帮上忙？
+
+**研究主题**　相似译文的启动效应
+
+**研究关联**　作者把相似译文作为提示加入神经机器翻译系统。特意检索的参考译文和碰巧排在前面的译文，作用可能不同。
+
+*收录依据 · 2026-12-17 · [S24](#s24)*
+
+<a id="p074"></a>
+
+## P074 · Evaluating Discourse Phenomena in Neural Machine Translation
+
+Rachel Bawden, Rico Sennrich, Alexandra Birch, Barry Haddow · NAACL 2018
+
+[原文](https://aclanthology.org/N18-1118/) · [外部 PDF](https://aclanthology.org/N18-1118.pdf) · [库内 PDF](../pdfs/02-localization-translation/P074-Evaluating-Discourse-Phenomena-in-Neural-Machine-Translation.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+同一句话放在不同的上下文里，正确译法会跟着变吗？
+
+**研究主题**　篇章衔接与词义消歧
+
+**研究关联**　图 2 和图 3 展示两种对照。需要上下文才能译对的例子，可以用来检查模型有没有错过有用线索。
+
+*收录依据 · 2026-12-17 · [S24](#s24)*
+
+<a id="p075"></a>
+
+## P075 · Measuring and Increasing Context Usage in Context-Aware Machine Translation
+
+Patrick Fernandes, Kayo Yin, Graham Neubig, André F. T. Martins · ACL-IJCNLP 2021
+
+[原文](https://aclanthology.org/2021.acl-long.505/) · [外部 PDF](https://aclanthology.org/2021.acl-long.505.pdf) · [库内 PDF](../pdfs/02-localization-translation/P075-Measuring-and-Increasing-Context-Usage-in-Context-Aware-Machine-Translation.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+前面几句原文和译文，模型各用了多少？
+
+**研究主题**　上下文使用程度的测量
+
+**研究关联**　图 2 比较分别使用源文和译文上下文的模型。用概率变化测影响时，还要另看最终译法是否变化。
+
+*收录依据 · 2026-12-17 · [S24](#s24)*
+
+<a id="p076"></a>
+
+## P076 · Paying More Attention to Source Context: Mitigating Unfaithful Translations from Large Language Model
+
+Hongbin Zhang, Kehai Chen (陈科海), Xuefeng Bai (白雪峰), Yang Xiang, Min Zhang · ACL Findings 2024
+
+[原文](https://aclanthology.org/2024.findings-acl.821/) · [外部 PDF](https://aclanthology.org/2024.findings-acl.821.pdf) · [库内 PDF](../pdfs/02-localization-translation/P076-Paying-More-Attention-to-Source-Context-Mitigating-Unfaithful-Translations-from-Large-Language-Model.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+英文已经写到一半，模型还会回头看原文吗？
+
+**研究主题**　已生成译文对忠实度的影响
+
+**研究关联**　研究通过注意力调整和对比解码减轻对生成前缀的依赖。跨越两条独立译文的影响需要另外检验。
+
+*收录依据 · 2026-12-17 · [S24](#s24)*
+
+<a id="p077"></a>
+
+## P077 · Context-Aware or Context-Insensitive? Assessing LLMs’ Performance in Document-Level Translation
+
+Wafaa Mohammed, Vlad Niculae · MT Summit 2025
+
+[原文](https://aclanthology.org/2025.mtsummit-1.10/) · [外部 PDF](https://aclanthology.org/2025.mtsummit-1.10.pdf) · [库内 PDF](../pdfs/02-localization-translation/P077-Context-Aware-or-Context-Insensitive-Assessing-LLMs-Performance-in-Document-Level-Translation.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改）
+
+把前文换成另一篇文章，译文还一样吗？
+
+**研究主题**　上下文扰动与归因
+
+**研究关联**　作者比较真实前文、其他文档的句子和随机词元，并分析代词翻译。测试批量翻译也可以保留目标句，只换同批的其他内容。
+
+*收录依据 · 2026-12-17 · [S24](#s24)*

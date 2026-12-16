@@ -1,6 +1,6 @@
 # Original PDF archive
 
-Saved: 51 / 65
+Saved: 62 / 77
 
 Downloads use public publisher/preprint URLs; inaccessible or mismatched files are not replaced with fabricated PDFs.
 
@@ -71,3 +71,15 @@ Downloads use public publisher/preprint URLs; inaccessible or mismatched files a
 | P063 | saved | [P063.pdf](pdfs/03-personalization-memory/P063-Panza-Investigating-the-Feasibility-of-Fully-Local-Personalized-Text-Generation.pdf) |
 | P064 | saved | [P064.pdf](pdfs/03-personalization-memory/P064-Capturing-Classic-Authorial-Style-in-Long-Form-Story-Generation-with-GRPO-Fine-Tuning.pdf) |
 | P065 | saved | [P065.pdf](pdfs/03-personalization-memory/P065-Catch-Me-If-You-Can-Not-Yet-LLMs-Still-Struggle-to-Imitate-the-Implicit-Writing-Styles-of-Everyday-A.pdf) |
+| P066 | saved | [P066.pdf](pdfs/02-localization-translation/P066-Efficient-but-Vulnerable-Benchmarking-and-Defending-LLM-Batch-Prompting-Attack.pdf) |
+| P067 | link_only | [arXiv PDF](https://arxiv.org/pdf/2611.03198) |
+| P068 | saved | [P068.pdf](pdfs/02-localization-translation/P068-The-Intrusion-Pathway-How-Non-Evidential-Context-Degrades-Language-Model-Performance.pdf) |
+| P069 | saved | [P069.pdf](pdfs/02-localization-translation/P069-Llama-See-Llama-Do-A-Mechanistic-Perspective-on-Contextual-Entrainment-and-Distraction-in-LLMs.pdf) |
+| P070 | saved | [P070.pdf](pdfs/02-localization-translation/P070-Analyzing-the-Attention-Heads-for-Pronoun-Disambiguation-in-Context-aware-Machine-Translation-Models.pdf) |
+| P071 | saved | [P071.pdf](pdfs/02-localization-translation/P071-Translation-Heads-Disentangling-meaning-from-language-in-LLM-based-machine-translation.pdf) |
+| P072 | saved | [P072.pdf](pdfs/02-localization-translation/P072-Batch-Prompting-Efficient-Inference-with-Large-Language-Model-APIs.pdf) |
+| P073 | saved | [P073.pdf](pdfs/02-localization-translation/P073-Priming-Neural-Machine-Translation.pdf) |
+| P074 | saved | [P074.pdf](pdfs/02-localization-translation/P074-Evaluating-Discourse-Phenomena-in-Neural-Machine-Translation.pdf) |
+| P075 | saved | [P075.pdf](pdfs/02-localization-translation/P075-Measuring-and-Increasing-Context-Usage-in-Context-Aware-Machine-Translation.pdf) |
+| P076 | saved | [P076.pdf](pdfs/02-localization-translation/P076-Paying-More-Attention-to-Source-Context-Mitigating-Unfaithful-Translations-from-Large-Language-Model.pdf) |
+| P077 | saved | [P077.pdf](pdfs/02-localization-translation/P077-Context-Aware-or-Context-Insensitive-Assessing-LLMs-Performance-in-Document-Level-Translation.pdf) |
