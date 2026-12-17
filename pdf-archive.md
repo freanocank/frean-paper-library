@@ -1,6 +1,6 @@
-# Original PDF archive
+# PDF archive
 
-Saved: 62 / 77
+Saved: 69 / 84
 
 Downloads use public publisher/preprint URLs; inaccessible or mismatched files are not replaced with fabricated PDFs.
 
@@ -83,3 +83,10 @@ Downloads use public publisher/preprint URLs; inaccessible or mismatched files a
 | P075 | saved | [P075.pdf](pdfs/02-localization-translation/P075-Measuring-and-Increasing-Context-Usage-in-Context-Aware-Machine-Translation.pdf) |
 | P076 | saved | [P076.pdf](pdfs/02-localization-translation/P076-Paying-More-Attention-to-Source-Context-Mitigating-Unfaithful-Translations-from-Large-Language-Model.pdf) |
 | P077 | saved | [P077.pdf](pdfs/02-localization-translation/P077-Context-Aware-or-Context-Insensitive-Assessing-LLMs-Performance-in-Document-Level-Translation.pdf) |
+| P078 | saved | [P078.pdf](pdfs/07-neuroai/P078-Shared-functional-specialization-in-transformer-based-language-models-and-the-human-brain.pdf) |
+| P079 | saved | [P079.pdf](pdfs/07-neuroai/P079-Shared-computational-principles-for-language-processing-in-humans-and-deep-language-models.pdf) |
+| P080 | saved | [P080.pdf](pdfs/07-neuroai/P080-Brains-and-algorithms-partially-converge-in-natural-language-processing.pdf) |
+| P081 | saved | [P081.pdf](pdfs/07-neuroai/P081-A-shared-model-based-linguistic-space-for-transmitting-our-thoughts-from-brain-to-brain-in-natural-conversations.pdf) · compressed copy · [original PDF](https://snastase.github.io/files/Zada_Neuron_2024.pdf) |
+| P082 | saved | [P082.pdf](pdfs/07-neuroai/P082-Interpreting-Brain-Responses-to-Language-with-Sparse-Features-from-Language-Models.pdf) · compressed copy · [original PDF](https://arxiv.org/pdf/2606.06857v3) |
+| P083 | saved | [P083.pdf](pdfs/07-neuroai/P083-Generative-causal-testing-bridges-data-driven-models-and-scientific-theories-in-language-neuroscience.pdf) |
+| P084 | saved | [P084.pdf](pdfs/07-neuroai/P084-The-LLM-Language-Network.pdf) |

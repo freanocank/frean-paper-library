@@ -12,7 +12,7 @@ I keep the papers I come across alongside the questions that led me to them. Tak
 
 [Browse the PDFs by ID](pdf-archive.md) · [Open the PDF folders](pdfs/) · [Trace the 13 original leads](papers/06-pending.md)
 
-The five reading lists are in Chinese. Each entry links to the original publication and, where available, the archived PDF. The questions explain why I included the work. For the authors’ findings, follow the source link.
+The six reading lists are in Chinese. Each entry links to the original publication and, where available, the archived PDF. The questions explain why I included the work. For the authors’ findings, follow the source link.
 
 | Reading list | Entries | Questions I’m exploring |
 | --- | ---: | --- |
@@ -21,10 +21,11 @@ The five reading lists are in Chinese. Each entry links to the original publicat
 | [Personal style, dialogue and long-term memory](papers/03-personalization-memory.md) | 15 | Can a model that sounds like me tell how my reply would change depending on who asked? |
 | [Agent learning, alignment and embodied AI](papers/04-agents-alignment.md) | 10 | Which parts of the training data affect how a model behaves? |
 | [AI-assisted writing and experimental methods](papers/05-writing-optimization.md) | 6 | At what stage of writing does AI help? |
+| [NeuroAI](papers/07-neuroai.md) | 7 | How can we tell whether a language model and the brain use similar computations? |
 
 ## Full text and notes
 
-Of the 77 entries, 62 have archived PDFs. Twelve link to the original source and three include separate research notes.
+Of the 84 entries, 69 have archived PDFs. Twelve link to the original source and three include separate research notes.
 
 - **P043 · Pretraining and misalignment** — [Full article on Anthropic’s site](https://alignment.anthropic.com/2026/pretraining-misalignment/) · [Research notes](notes/04-agents-alignment/P043-Pretraining-Data-Can-Play-a-Large-Role-in-Misalignment.research-notes.md)
 - **P058 · High-difficulty English reading comprehension** — [Publisher article](https://www.nature.com/articles/s41598-026-66422-3) · [Research notes](notes/02-localization-translation/P058-AERC-High-Difficulty-English-Reading-Comprehension.research-notes.md). The publisher PDF is linked but not archived locally.
@@ -32,6 +33,6 @@ Of the 77 entries, 62 have archived PDFs. Twelve link to the original source and
 
 ## Trace a reference
 
-The [catalog](papers.jsonl) records why each item was included. Some came up in conversation, others came from reading lists or related searches. For example, `P001` cites `S04` and `S14`. Look up those IDs in the [discussion index](discussion-sources.json) for dates and topics. Titles and first authors have been checked against source records. Conversation dates reflect the records located so far. Reading status remains unconfirmed for all 77 entries. Check the original publication before citing it.
+The [catalog](papers.jsonl) records why each item was included. Some came up in conversation, others came from reading lists or related searches. For example, `P001` cites `S04` and `S14`. Look up those IDs in the [discussion index](discussion-sources.json) for dates and topics. Titles and first authors have been checked against source records. Conversation dates reflect the records located so far. Reading status remains unconfirmed for all 84 entries. Check the original publication before citing it.
 
 The [PDF manifest](pdf-manifest.json) lists file paths and SHA-256 checksums for the archived copies.

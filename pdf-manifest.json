@@ -1,6 +1,6 @@
 {
-  "total": 77,
-  "saved": 62,
+  "total": 84,
+  "saved": 69,
   "not_downloaded": 15,
   "records": [
     {
@@ -671,6 +671,71 @@
       "path": "pdfs/02-localization-translation/P077-Context-Aware-or-Context-Insensitive-Assessing-LLMs-Performance-in-Document-Level-Translation.pdf",
       "bytes": 302518,
       "sha256": "0cbc0af9434eb25a1bbeba4565f3d09376e40610423afc852e7d0eb74742b339"
+    },
+    {
+      "id": "P078",
+      "title": "Shared functional specialization in transformer-based language models and the human brain",
+      "source_url": "https://www.nature.com/articles/s41467-024-49173-5.pdf",
+      "status": "saved",
+      "path": "pdfs/07-neuroai/P078-Shared-functional-specialization-in-transformer-based-language-models-and-the-human-brain.pdf",
+      "bytes": 5689990,
+      "sha256": "0eaaa163f15ba8ee075a3915ab9f6d4740ce77f585a23b0b2406f5e5fbe4e4d4"
+    },
+    {
+      "id": "P079",
+      "title": "Shared computational principles for language processing in humans and deep language models",
+      "source_url": "https://www.nature.com/articles/s41593-022-01026-4.pdf",
+      "status": "saved",
+      "path": "pdfs/07-neuroai/P079-Shared-computational-principles-for-language-processing-in-humans-and-deep-language-models.pdf",
+      "bytes": 5479285,
+      "sha256": "31ce3ea517063b2ec890e6bdf03c20d6dcc86ec755a4e86773e84e3c493b9032"
+    },
+    {
+      "id": "P080",
+      "title": "Brains and algorithms partially converge in natural language processing",
+      "source_url": "https://www.nature.com/articles/s42003-022-03036-1.pdf",
+      "status": "saved",
+      "path": "pdfs/07-neuroai/P080-Brains-and-algorithms-partially-converge-in-natural-language-processing.pdf",
+      "bytes": 4243799,
+      "sha256": "121ae2847e8c5666c3555c42898478d41e40d97d57914a396b7606e227d13117"
+    },
+    {
+      "id": "P081",
+      "title": "A shared model-based linguistic space for transmitting our thoughts from brain to brain in natural conversations",
+      "source_url": "https://snastase.github.io/files/Zada_Neuron_2024.pdf",
+      "status": "saved",
+      "path": "pdfs/07-neuroai/P081-A-shared-model-based-linguistic-space-for-transmitting-our-thoughts-from-brain-to-brain-in-natural-conversations.pdf",
+      "bytes": 7449076,
+      "sha256": "b0af223f4196af388784ab4ff639407c327b993a07f4255543e4c0607b307668",
+      "modifications": "第 5、7 页的图文转为 260 dpi 页面图像，保留可搜索文字层。"
+    },
+    {
+      "id": "P082",
+      "title": "Interpreting Brain Responses to Language with Sparse Features from Language Models",
+      "source_url": "https://arxiv.org/pdf/2606.06857v3",
+      "status": "saved",
+      "path": "pdfs/07-neuroai/P082-Interpreting-Brain-Responses-to-Language-with-Sparse-Features-from-Language-Models.pdf",
+      "bytes": 12078540,
+      "sha256": "0fdf7f967770eca037f81e4c3e5768b682aa8a47119d224b04abd1c07ea52f9e",
+      "modifications": "压缩了内嵌图像。"
+    },
+    {
+      "id": "P083",
+      "title": "Generative causal testing bridges data-driven models and scientific theories in language neuroscience",
+      "source_url": "https://www.nature.com/articles/s41593-026-02526-3.pdf",
+      "status": "saved",
+      "path": "pdfs/07-neuroai/P083-Generative-causal-testing-bridges-data-driven-models-and-scientific-theories-in-language-neuroscience.pdf",
+      "bytes": 3372263,
+      "sha256": "78edccaf1443f148d22c9df98aadc6141ca54b09956dd55bacdb5d3312d02fda"
+    },
+    {
+      "id": "P084",
+      "title": "The LLM Language Network: A Neuroscientific Approach for Identifying Causally Task-Relevant Units",
+      "source_url": "https://aclanthology.org/2025.naacl-long.544.pdf",
+      "status": "saved",
+      "path": "pdfs/07-neuroai/P084-The-LLM-Language-Network.pdf",
+      "bytes": 3654182,
+      "sha256": "071bec47fde595a87f36c10a3c0a935d510aee21c64336a8035be1a9c4d94ca7"
     }
   ]
 }
