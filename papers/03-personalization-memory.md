@@ -285,3 +285,27 @@ Zhengxiang Wang, Nafis Irtiza Tripto, Solha Park, Zhenzhen Li, Jiawei Zhou · Fi
 **研究关联**　研究覆盖四百多位作者，比较新闻、邮件、博客和论坛等文体。给出少量范例后，模型模仿非正式表达仍有困难。论文没有直接测试微调。对个人语料库来说，可以把聊天、随笔和正式文章分开评，额外测一次只给聊天范例时，文章会被改成什么样。
 
 *收录依据 · 2026-12-15 · [S23](#s23)*
+
+---
+
+<a id="s26"></a>
+
+## S26 · 模型能自己查原始记录以后，还需要提前替它挑好哪些信息？
+
+2026 年 12 月 22 日
+
+<a id="p085"></a>
+
+## P085 · The bitter lesson for agent memory
+
+Arjun Kumar · Hatchery · 2026-12-02 · 研究博客
+
+[原文与交互图表](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · [官方 Markdown 全文](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory.md) · [研读笔记](../notes/03-personalization-memory/P085-The-bitter-lesson-for-agent-memory.research-notes.md)
+
+摘要里写着“内存泄漏修好了”。一个月后想再跑一遍当时的命令，到哪里找场景名和循环次数？
+
+**研究主题**　主动搜索、原始日志与记忆整理
+
+**研究关联**　把两个问题分开测。一个是由谁决定查什么，另一个是用什么方法找候选。固定模型和检索工具，让 Agent 读完第一批结果再查一次，看看它能多找回多少关键证据。然后固定查询策略，单独比较有无向量检索。
+
+*收录依据 · 2026-12-22 · [S26](#s26)*

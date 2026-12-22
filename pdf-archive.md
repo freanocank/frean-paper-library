@@ -1,6 +1,6 @@
 # PDF archive
 
-Saved: 69 / 84
+Saved: 69 / 85
 
 Downloads use public publisher/preprint URLs; inaccessible or mismatched files are not replaced with fabricated PDFs.
 
@@ -90,3 +90,4 @@ Downloads use public publisher/preprint URLs; inaccessible or mismatched files a
 | P082 | saved | [P082.pdf](pdfs/07-neuroai/P082-Interpreting-Brain-Responses-to-Language-with-Sparse-Features-from-Language-Models.pdf) · compressed copy · [original PDF](https://arxiv.org/pdf/2606.06857v3) |
 | P083 | saved | [P083.pdf](pdfs/07-neuroai/P083-Generative-causal-testing-bridges-data-driven-models-and-scientific-theories-in-language-neuroscience.pdf) |
 | P084 | saved | [P084.pdf](pdfs/07-neuroai/P084-The-LLM-Language-Network.pdf) |
+| P085 | link_only | [Official HTML](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · [Official Markdown](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory.md) · [Research notes](notes/03-personalization-memory/P085-The-bitter-lesson-for-agent-memory.research-notes.md) |

@@ -1,7 +1,7 @@
 {
-  "total": 84,
+  "total": 85,
   "saved": 69,
-  "not_downloaded": 15,
+  "not_downloaded": 16,
   "records": [
     {
       "id": "P001",
@@ -736,6 +736,15 @@
       "path": "pdfs/07-neuroai/P084-The-LLM-Language-Network.pdf",
       "bytes": 3654182,
       "sha256": "071bec47fde595a87f36c10a3c0a935d510aee21c64336a8035be1a9c4d94ca7"
+    },
+    {
+      "id": "P085",
+      "title": "The bitter lesson for agent memory",
+      "source_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "status": "link_only",
+      "reason": "Hatchery provides the article in HTML and Markdown. No original PDF identified.",
+      "notes_path": "notes/03-personalization-memory/P085-The-bitter-lesson-for-agent-memory.research-notes.md",
+      "notes_type": "research_notes"
     }
   ]
 }
