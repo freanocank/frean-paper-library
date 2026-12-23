@@ -2,7 +2,7 @@
 
 Arjun Kumar · Hatchery · 2026-12-02
 
-[原文与交互图表](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · [官方 Markdown 全文](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory.md) · [实验代码](https://github.com/clavia-labs/agent-memory-benchmarks) · [回到阅读清单](../../papers/03-personalization-memory.md#s26)
+[原文与交互图表](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · [官方 Markdown 全文](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory.md) · [仓库全文](../../markdown/03-personalization-memory/P085-The-bitter-lesson-for-agent-memory.md) · [实验代码](https://github.com/clavia-labs/agent-memory-benchmarks) · [回到阅读清单](../../papers/03-personalization-memory.md#s26)
 
 ## 一个月后要重跑那条命令
 

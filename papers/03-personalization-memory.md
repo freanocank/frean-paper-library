@@ -300,7 +300,7 @@ Zhengxiang Wang, Nafis Irtiza Tripto, Solha Park, Zhenzhen Li, Jiawei Zhou · Fi
 
 Arjun Kumar · Hatchery · 2026-12-02 · 研究博客
 
-[原文与交互图表](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · [官方 Markdown 全文](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory.md) · [研读笔记](../notes/03-personalization-memory/P085-The-bitter-lesson-for-agent-memory.research-notes.md)
+[原文与交互图表](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · [官方 Markdown 全文](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory.md) · [仓库全文](../markdown/03-personalization-memory/P085-The-bitter-lesson-for-agent-memory.md) · [研读笔记](../notes/03-personalization-memory/P085-The-bitter-lesson-for-agent-memory.research-notes.md)
 
 摘要里写着“内存泄漏修好了”。一个月后想再跑一遍当时的命令，到哪里找场景名和循环次数？
 

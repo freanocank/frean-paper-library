@@ -27,7 +27,7 @@
 
 85 条记录中，69 条有库内 PDF，另有 12 条仅链接原文、4 条附独立研读笔记。
 
-- **P085 · Agent 怎样找回过去的记录** — [Hatchery 全文](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · [官方 Markdown](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory.md) · [研读笔记](notes/03-personalization-memory/P085-The-bitter-lesson-for-agent-memory.research-notes.md)
+- **P085 · Agent 怎样找回过去的记录** — [Hatchery 全文](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · [官方 Markdown](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory.md) · [仓库全文](markdown/03-personalization-memory/P085-The-bitter-lesson-for-agent-memory.md) · [研读笔记](notes/03-personalization-memory/P085-The-bitter-lesson-for-agent-memory.research-notes.md)
 - **P043 · 预训练数据与模型失对齐** — [Anthropic 官网全文](https://alignment.anthropic.com/2026/pretraining-misalignment/) · [研究笔记](notes/04-agents-alignment/P043-Pretraining-Data-Can-Play-a-Large-Role-in-Misalignment.research-notes.md)
 - **P058 · 高难度英语阅读理解与 LoRA 跨难度迁移** — [Nature 正式论文](https://www.nature.com/articles/s41598-026-66422-3) · [独立研读笔记](notes/02-localization-translation/P058-AERC-High-Difficulty-English-Reading-Comprehension.research-notes.md)。出版方 PDF 已链接，尚未归档二进制文件。
 - **P046 · AI 辅助学术写作综述** — [期刊页面](https://doi.org/10.1016/j.jeap.2026.101726) · [根据摘要整理的笔记](notes/05-writing-optimization/P046-A-systematic-review-of-AI-assisted-academic-writing.source-notes.md)。这篇还没有拿到全文。
