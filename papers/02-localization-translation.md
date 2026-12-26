@@ -572,3 +572,59 @@ Wafaa Mohammed, Vlad Niculae · MT Summit 2025
 **研究关联**　作者比较真实前文、其他文档的句子和随机词元，并分析代词翻译。测试批量翻译也可以保留目标句，只换同批的其他内容。
 
 *收录依据 · 2026-12-17 · [S24](#s24)*
+
+<a id="s27"></a>
+
+# 模型看懂了画面，怎么还会漏掉一句别扭的文案？
+
+“准备好了吗？”放在队友对话里很自然，放在显示准备人数的栏位上就奇怪了。只读这一句话，可能连它是说给谁听的都不知道。可把整段录屏交给模型，多少画面真正帮它做了判断？
+
+[P086](#p086) 追查无关图像从哪里影响答案。[P087](#p087) 比较读图和答题分开做的得失。[P088](#p088) 回到游戏文本，说明即使只看文字，有些语气变化也很难被发现。
+
+<a id="p086"></a>
+
+## P086 · Back to the Question: Tracing Visual Distraction Through Text Tokens
+
+Marie Amale Huynh, Regev Cohen, Serena Yeung-Levy, Sivan Doveh · arXiv:2611.15039v1 · 2026
+
+[原文](https://arxiv.org/abs/2611.15039v1) · [外部 PDF](https://arxiv.org/pdf/2611.15039v1) · [网页全文](https://arxiv.org/html/2611.15039v1) · [研读笔记](../notes/02-localization-translation/P086-Back-to-the-Question.research-notes.md) · [arXiv 许可](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
+
+已经告诉模型看哪张图，为什么其他图还会影响答案？
+
+**研究主题**　无关图像怎样影响模型对问题的表征
+
+**研究关联**　作者在 Qwen2.5-VL-7B 的中间层分别阻断几条信息通路。截断干扰图传给文本的信息，能救回一部分原本答对、加图后答错的题。换到录屏审校，我想固定文字和目标画面，只替换周围的画面，看哪些语言判断会跟着变。
+
+*收录依据 · 2026-12-26 · [S27](#s27)*
+
+<a id="p087"></a>
+
+## P087 · Reading, Not Thinking: Understanding and Bridging the Modality Gap When Text Becomes Pixels in Multimodal LLMs
+
+Kaiser Sun, Xiaochuang Yuan, Hongjun Liu, Chen Zhao, Cheng Zhang, Mark Dredze, Fan Bai · arXiv:2603.09095v4 · 2026
+
+[原文](https://arxiv.org/abs/2603.09095v4) · [外部 PDF](https://arxiv.org/pdf/2603.09095v4) · [库内 PDF](../pdfs/02-localization-translation/P087-Reading-Not-Thinking.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改） · [表 1](https://arxiv.org/html/2603.09095v4#S4)
+
+同样先把图里的字抄出来，换一个干净的上下文再答题，会更准吗？
+
+**研究主题**　图中文字的识别与后续推理
+
+**研究关联**　在渲染成图片的 GSM8K 数学题上，从一次完成转录和解题改为分两次完成，Qwen3-VL-8B 的成绩从 56.94 升至 94.77，GPT-5.2 却从 77.86 降至 68.16。要检验分开审校有没有用，应该先让各组拿到完全相同的转录，再比较它们找出了哪些问题。
+
+*收录依据 · 2026-12-26 · [S27](#s27)*
+
+<a id="p088"></a>
+
+## P088 · Benchmarking Large Language Models for Game Localization Quality Assurance: A Cross-Model, Cross-Lingual Analysis
+
+Mao Tian, Na Wu · AMTA 2026 · Research Track · pp. 186–201
+
+[原文](https://aclanthology.org/2026.amta-research.12/) · [外部 PDF](https://aclanthology.org/2026.amta-research.12.pdf) · [库内 PDF](../pdfs/02-localization-translation/P088-Benchmarking-Large-Language-Models-for-Game-Localization-Quality-Assurance.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（原版，未修改） · [表 5 及下页分析](https://aclanthology.org/2026.amta-research.12.pdf#page=6) · [出版平台许可说明](https://aclanthology.org/faq/copyright/)
+
+角色突然改用敬语，和一句话听起来稍微冷淡了些，模型同样容易发现吗？
+
+**研究主题**　游戏本地化审校中不同风格问题的检出差异
+
+**研究关联**　作者按规则植入错误，要求模型判断译文有没有问题。策略游戏子集里，跨模型汇总的语域不匹配召回率为 0.80，细微语气变化只有 0.45。做真实审校时，还要看它能否指出哪几个字改变了语气，并区分有意的角色表达和翻译失误。
+
+*收录依据 · 2026-12-26 · [S27](#s27)*

@@ -1,6 +1,6 @@
 # PDF archive
 
-Saved: 69 / 85
+Saved: 71 / 88
 
 Downloads use public publisher/preprint URLs; inaccessible or mismatched files are not replaced with fabricated PDFs.
 
@@ -91,3 +91,6 @@ Downloads use public publisher/preprint URLs; inaccessible or mismatched files a
 | P083 | saved | [P083.pdf](pdfs/07-neuroai/P083-Generative-causal-testing-bridges-data-driven-models-and-scientific-theories-in-language-neuroscience.pdf) |
 | P084 | saved | [P084.pdf](pdfs/07-neuroai/P084-The-LLM-Language-Network.pdf) |
 | P085 | link_only | [Official HTML](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · [Official Markdown](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory.md) · [Research notes](notes/03-personalization-memory/P085-The-bitter-lesson-for-agent-memory.research-notes.md) |
+| P086 | link_only | [Original PDF](https://arxiv.org/pdf/2611.15039v1) · [Research notes](notes/02-localization-translation/P086-Back-to-the-Question.research-notes.md) |
+| P087 | saved | [P087.pdf](pdfs/02-localization-translation/P087-Reading-Not-Thinking.pdf) |
+| P088 | saved | [P088.pdf](pdfs/02-localization-translation/P088-Benchmarking-Large-Language-Models-for-Game-Localization-Quality-Assurance.pdf) |

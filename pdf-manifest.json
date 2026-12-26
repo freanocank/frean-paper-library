@@ -1,7 +1,7 @@
 {
-  "total": 85,
-  "saved": 69,
-  "not_downloaded": 16,
+  "total": 88,
+  "saved": 71,
+  "not_downloaded": 17,
   "records": [
     {
       "id": "P001",
@@ -745,6 +745,33 @@
       "reason": "Hatchery provides the article in HTML and Markdown. No original PDF identified.",
       "notes_path": "notes/03-personalization-memory/P085-The-bitter-lesson-for-agent-memory.research-notes.md",
       "notes_type": "research_notes"
+    },
+    {
+      "id": "P086",
+      "title": "Back to the Question: Tracing Visual Distraction Through Text Tokens",
+      "source_url": "https://arxiv.org/pdf/2611.15039v1",
+      "status": "link_only",
+      "reason": "arXiv non-exclusive distribution license. See the versioned original PDF and research notes.",
+      "notes_path": "notes/02-localization-translation/P086-Back-to-the-Question.research-notes.md",
+      "notes_type": "research_notes"
+    },
+    {
+      "id": "P087",
+      "title": "Reading, Not Thinking: Understanding and Bridging the Modality Gap When Text Becomes Pixels in Multimodal LLMs",
+      "source_url": "https://arxiv.org/pdf/2603.09095v4",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P087-Reading-Not-Thinking.pdf",
+      "bytes": 2580798,
+      "sha256": "d1e9122d41bdafacc64ab4a96df3cf1ab9f804113a1568f7a07a19fa700be9b4"
+    },
+    {
+      "id": "P088",
+      "title": "Benchmarking Large Language Models for Game Localization Quality Assurance: A Cross-Model, Cross-Lingual Analysis",
+      "source_url": "https://aclanthology.org/2026.amta-research.12.pdf",
+      "status": "saved",
+      "path": "pdfs/02-localization-translation/P088-Benchmarking-Large-Language-Models-for-Game-Localization-Quality-Assurance.pdf",
+      "bytes": 1676237,
+      "sha256": "c134680f136f70e012bb870b9e63fda63146296b23c84458f79021403350d0eb"
     }
   ]
 }
